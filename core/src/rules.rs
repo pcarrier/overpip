@@ -28,7 +28,7 @@ pub const COLOR_NAMES: [&str; 4] = ["Ember", "Gold", "Azure", "Violet"];
 /// With three players, the fourth color belongs to nobody.
 const NEUTRAL: u8 = 3;
 const NEUTRAL_PER_PLAYER: usize = 6;
-const DIRECTIONS: [(isize, isize); 4] = [(0, 1), (1, 0), (1, 1), (1, -1)];
+pub(crate) const DIRECTIONS: [(isize, isize); 4] = [(0, 1), (1, 0), (1, 1), (1, -1)];
 
 wire! {
     #[derive(Copy, Eq)]
@@ -161,7 +161,7 @@ impl Area {
         }
     }
 
-    fn including(self, index: usize) -> Area {
+    pub(crate) fn including(self, index: usize) -> Area {
         let cell = Area::at(index);
         Area {
             left: self.left.min(cell.left),
@@ -213,7 +213,7 @@ pub fn visible_area(board: &[Option<Card>], expand: bool) -> Area {
 }
 
 /// The square `n` steps from `index` in direction `(dy, dx)`, if on the table.
-fn step(index: usize, (dy, dx): (isize, isize), n: isize) -> Option<usize> {
+pub(crate) fn step(index: usize, (dy, dx): (isize, isize), n: isize) -> Option<usize> {
     let x = (index % SIZE) as isize + dx * n;
     let y = (index / SIZE) as isize + dy * n;
     let on = |v: isize| (0..SIZE as isize).contains(&v);
@@ -285,7 +285,7 @@ fn line_through(board: &[Option<Card>], index: usize, length: usize) -> Option<V
 }
 
 /// Fisher–Yates, drawing from `random(n)`, uniform in `0..n`.
-fn shuffle<T>(items: &mut [T], random: &mut impl FnMut(usize) -> usize) {
+pub(crate) fn shuffle<T>(items: &mut [T], random: &mut impl FnMut(usize) -> usize) {
     for index in (1..items.len()).rev() {
         items.swap(index, random(index + 1));
     }
@@ -376,58 +376,10 @@ impl Game {
         if can_move {
             self.turn = next as u8;
         } else {
-            let round = self.blocked_round();
+            let round = blocked_round(&self.board, players);
             self.end_round(round, random);
         }
         Ok(())
-    }
-
-    /// A blocked round goes to the most lines one card short of winning, then
-    /// to the lowest total; a tie after that has no winner.
-    fn blocked_round(&self) -> Round {
-        let players = self.players();
-        let length = line_length(players) - 1;
-        let mut scores = vec![Score::default(); players];
-        let mut cells = vec![BTreeSet::new(); players];
-        for (start, card) in self
-            .board
-            .iter()
-            .enumerate()
-            .filter_map(|(index, card)| Some((index, (*card)?)))
-        {
-            let Some(owner) = owner_of(players, card.color) else {
-                continue;
-            };
-            for direction in DIRECTIONS {
-                let Some(line) = segment(start, direction, length) else {
-                    continue;
-                };
-                let cards: Option<Vec<Card>> = line
-                    .iter()
-                    .map(|&square| self.board[square].filter(|other| other.color == card.color))
-                    .collect();
-                let Some(cards) = cards else { continue };
-                scores[owner].lines += 1;
-                scores[owner].points += cards.iter().map(|card| u16::from(card.rank)).sum::<u16>();
-                cells[owner].extend(line);
-            }
-        }
-        // `Less` when `a` is ahead of `b`.
-        let ahead = |a: &Score, b: &Score| b.lines.cmp(&a.lines).then(a.points.cmp(&b.points));
-        let mut order: Vec<usize> = (0..players).collect();
-        order.sort_by(|&a, &b| ahead(&scores[a], &scores[b]));
-        let (first, second) = (order[0], order[1]);
-        let winner = (scores[first].lines > 0 && ahead(&scores[first], &scores[second]).is_lt())
-            .then_some(first);
-        Round {
-            winner: winner.map(|player| player as u8),
-            reason: Reason::Blocked,
-            line: winner.map_or_else(Vec::new, |player| {
-                cells[player].iter().map(|&square| square as u16).collect()
-            }),
-            trophy: None,
-            scores,
-        }
     }
 
     /// Record the round, then either end the game or return every card except
@@ -474,6 +426,52 @@ impl Game {
         }
         self.starter = winner.unwrap_or(self.starter);
         self.turn = self.starter;
+    }
+}
+
+/// A blocked round goes to the most lines one card short of winning, then
+/// to the lowest total; a tie after that has no winner.
+pub(crate) fn blocked_round(board: &[Option<Card>], players: usize) -> Round {
+    let length = line_length(players) - 1;
+    let mut scores = vec![Score::default(); players];
+    let mut cells = vec![BTreeSet::new(); players];
+    for (start, card) in board
+        .iter()
+        .enumerate()
+        .filter_map(|(index, card)| Some((index, (*card)?)))
+    {
+        let Some(owner) = owner_of(players, card.color) else {
+            continue;
+        };
+        for direction in DIRECTIONS {
+            let Some(line) = segment(start, direction, length) else {
+                continue;
+            };
+            let cards: Option<Vec<Card>> = line
+                .iter()
+                .map(|&square| board[square].filter(|other| other.color == card.color))
+                .collect();
+            let Some(cards) = cards else { continue };
+            scores[owner].lines += 1;
+            scores[owner].points += cards.iter().map(|card| u16::from(card.rank)).sum::<u16>();
+            cells[owner].extend(line);
+        }
+    }
+    // `Less` when `a` is ahead of `b`.
+    let ahead = |a: &Score, b: &Score| b.lines.cmp(&a.lines).then(a.points.cmp(&b.points));
+    let mut order: Vec<usize> = (0..players).collect();
+    order.sort_by(|&a, &b| ahead(&scores[a], &scores[b]));
+    let (first, second) = (order[0], order[1]);
+    let winner = (scores[first].lines > 0 && ahead(&scores[first], &scores[second]).is_lt())
+        .then_some(first);
+    Round {
+        winner: winner.map(|player| player as u8),
+        reason: Reason::Blocked,
+        line: winner.map_or_else(Vec::new, |player| {
+            cells[player].iter().map(|&square| square as u16).collect()
+        }),
+        trophy: None,
+        scores,
     }
 }
 

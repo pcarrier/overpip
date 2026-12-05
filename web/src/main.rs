@@ -3,6 +3,7 @@
 mod account;
 mod api;
 mod board;
+mod bot_controls;
 mod cards;
 mod i18n;
 mod lobby;

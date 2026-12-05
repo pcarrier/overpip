@@ -14,7 +14,7 @@
     "title": "Allinea il tuo colore.",
     "pitch": "Un gioco di carte da due a quattro giocatori. Forma una fila di carte del tuo colore e vinci due round per aggiudicarti la partita.",
     "localTitle": "Gioca in locale",
-    "localText": "Condividete uno schermo e passatevi il dispositivo a ogni turno. La partita resta su questo dispositivo.",
+    "localText": "Gioca contro un bot o condividi lo schermo con gli amici. La partita resta su questo dispositivo.",
     "continue": "Continua la partita locale",
     "setUp": "Prepara una partita locale",
     "onlineTitle": "Gioca online",
@@ -73,11 +73,23 @@
     "colorsTitle": "Colori e blocco",
     "colors": "In due, ciascuno gioca due colori. In tre, ciascuno gioca un colore più sei carte Viola neutrali che non contano mai; le carte neutrali giocate vengono ridistribuite in parti uguali tra un round e l'altro. Se il giocatore successivo non può posare la sua carta, il round finisce: vince chi ha più file da tre (da quattro in due) e, in caso di parità, il totale più basso."
   },
+  "bot": {
+    "beginner": "Principiante",
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile",
+    "delay": "Ritardo del bot (ms):",
+    "autoRestart": "Riavvio automatico",
+    "difficulty": "Difficoltà",
+    "expert": "Esperto",
+    "forPlayer": "Bot per {name}"
+  },
   "local": {
     "confirmAbandon": "Abbandonare questa partita?",
     "newGame": "Nuova partita",
     "abandon": "Abbandona partita",
     "setupTitle": "Prepara una partita locale",
+    "duelText": "Nelle partite a due, usa il pulsante del robot per affidare quel posto al computer.",
     "setupText": "Giocate a turno su un solo schermo. Passate il dispositivo a chi viene nominato dopo.",
     "start": "Inizia",
     "player": "Giocatore {n}"

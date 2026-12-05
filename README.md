@@ -1,6 +1,6 @@
 # Overpip
 
-Overpip is an online card game for two to four players. Offer a game in the lobby, join an open game, or choose **Find a game** to join the oldest open game of the chosen size (or offer one if there is none). Open a finished game to replay it. A game page shows who is on it and offers voice chat to everyone there. To share one screen, choose **Play on this device**: the browser runs the rules itself and players take turns on the same machine. Guests can choose a nickname, play immediately, and create a passkey later while keeping the same player identity and games.
+Overpip is an online card game for two to four players. Offer a game in the lobby, join an open game, or choose **Find a game** to join the oldest open game of the chosen size (or offer one if there is none). Open a finished game to replay it. A game page shows who is on it and offers voice chat to everyone there. To share one screen, choose **Play locally**. In a two-player game, use either seat’s robot button in setup or beside the board to hand it to the computer. Choose a difficulty for each seat, enable both to watch a game, or adjust the delay and auto-restart. The browser runs both the rules and the bots. Guests can choose a nickname, play immediately, and create a passkey later while keeping the same player identity and games.
 
 ## Rules
 

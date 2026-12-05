@@ -14,7 +14,7 @@
     "title": "Line up your color.",
     "pitch": "A card game for two to four players. Build a line of cards in your color and win two rounds to take the game.",
     "localTitle": "Play locally",
-    "localText": "Share one screen and pass the device between turns. Your game stays on this device.",
+    "localText": "Play against a bot or share the screen with friends. Your game stays on this device.",
     "continue": "Continue local game",
     "setUp": "Set up a local game",
     "onlineTitle": "Play online",
@@ -73,11 +73,23 @@
     "colorsTitle": "Colors and blocking",
     "colors": "With two players, each plays two colors. With three, each plays one color plus six neutral Violet cards that never count; played neutral cards are shared out again equally between rounds. If the next player cannot place their card, the round ends: most lines of three (four with two players) wins, and ties go to the lowest total."
   },
+  "bot": {
+    "beginner": "Beginner",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "delay": "Bot delay (ms):",
+    "autoRestart": "Auto-restart",
+    "difficulty": "Difficulty",
+    "expert": "Expert",
+    "forPlayer": "Bot for {name}"
+  },
   "local": {
     "confirmAbandon": "Abandon this game?",
     "newGame": "New game",
     "abandon": "Abandon game",
     "setupTitle": "Set up a local game",
+    "duelText": "In a two-player game, use a robot button to let the computer play that seat.",
     "setupText": "Take turns on one screen. Pass the device to whoever is named next.",
     "start": "Start game",
     "player": "Player {n}"

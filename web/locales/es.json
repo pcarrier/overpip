@@ -14,7 +14,7 @@
     "title": "Alinea tu color.",
     "pitch": "Un juego de cartas para dos a cuatro jugadores. Forma una línea de cartas de tu color y gana dos rondas para llevarte la partida.",
     "localTitle": "Jugar en local",
-    "localText": "Compartid una pantalla y pasad el dispositivo en cada turno. La partida se queda en este dispositivo.",
+    "localText": "Jugad contra un bot o compartid pantalla con amigos. La partida se guarda en este dispositivo.",
     "continue": "Continuar partida local",
     "setUp": "Preparar una partida local",
     "onlineTitle": "Jugar en línea",
@@ -73,11 +73,23 @@
     "colorsTitle": "Colores y bloqueo",
     "colors": "Con dos jugadores, cada uno juega dos colores. Con tres, cada uno juega un color más seis cartas Violeta neutrales que nunca cuentan; las cartas neutrales jugadas se reparten de nuevo a partes iguales entre rondas. Si el siguiente jugador no puede colocar su carta, la ronda termina: gana quien tenga más líneas de tres (cuatro con dos jugadores), y en caso de empate, el total más bajo."
   },
+  "bot": {
+    "beginner": "Principiante",
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil",
+    "delay": "Retraso del bot (ms):",
+    "autoRestart": "Auto-reinicio",
+    "difficulty": "Dificultad",
+    "expert": "Experto",
+    "forPlayer": "Bot para {name}"
+  },
   "local": {
     "confirmAbandon": "¿Abandonar esta partida?",
     "newGame": "Nueva partida",
     "abandon": "Abandonar partida",
     "setupTitle": "Preparar una partida local",
+    "duelText": "En las partidas de dos, pulsad el botón de robot de un jugador para que juegue el ordenador.",
     "setupText": "Jugad por turnos en una sola pantalla. Pasad el dispositivo a quien se nombre a continuación.",
     "start": "Empezar",
     "player": "Jugador {n}"

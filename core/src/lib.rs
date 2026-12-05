@@ -4,6 +4,7 @@
 extern crate alloc;
 
 pub mod api;
+pub mod bot;
 pub mod rules;
 
 /// Declares types that cross the wire: stored and sent by the Flower module

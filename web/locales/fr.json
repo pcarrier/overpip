@@ -14,7 +14,7 @@
     "title": "Alignez votre couleur.",
     "pitch": "Un jeu de cartes pour deux à quatre joueur·euse·s. Formez une ligne de cartes de votre couleur et gagnez deux manches pour remporter la partie.",
     "localTitle": "Jouer en local",
-    "localText": "Partagez un écran et passez l’appareil à chaque tour. La partie reste sur cet appareil.",
+    "localText": "Affrontez un robot ou partagez l’écran avec vos proches. La partie reste sur cet appareil.",
     "continue": "Reprendre la partie locale",
     "setUp": "Préparer une partie locale",
     "onlineTitle": "Jouer en ligne",
@@ -73,11 +73,23 @@
     "colorsTitle": "Couleurs et blocage",
     "colors": "À deux, chaque personne joue deux couleurs. À trois, chacune joue une couleur plus six cartes Violet neutres qui ne comptent jamais ; les cartes neutres jouées sont redistribuées à parts égales entre les manches. Si la personne suivante ne peut pas poser sa carte, la manche s’arrête : le plus de lignes de trois (quatre à deux) l’emporte, et en cas d’égalité, le plus petit total gagne."
   },
+  "bot": {
+    "beginner": "Débutant",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "delay": "Délai du bot (ms) :",
+    "autoRestart": "Redémarrage auto",
+    "difficulty": "Difficulté",
+    "expert": "Expert",
+    "forPlayer": "Robot pour {name}"
+  },
   "local": {
     "confirmAbandon": "Abandonner cette partie ?",
     "newGame": "Nouvelle partie",
     "abandon": "Abandonner la partie",
     "setupTitle": "Préparer une partie locale",
+    "duelText": "À deux, utilisez le bouton robot d’une place pour la confier à l’ordinateur.",
     "setupText": "Jouez à tour de rôle sur un seul écran. Passez l’appareil à la personne nommée ensuite.",
     "start": "Commencer",
     "player": "Joueur·euse {n}"

@@ -14,7 +14,7 @@
     "title": "Vicigu vian koloron.",
     "pitch": "Kartludo por du ĝis kvar ludantoj. Faru vicon de kartoj en via koloro kaj gajnu du raŭndojn por venki en la ludo.",
     "localTitle": "Ludi loke",
-    "localText": "Kunhavu unu ekranon kaj transdonu la aparaton ĉe ĉiu vico. La ludo restas en ĉi tiu aparato.",
+    "localText": "Ludu kontraŭ roboto aŭ dividu la ekranon kun amikoj. La ludo restas en ĉi tiu aparato.",
     "continue": "Daŭrigi lokan ludon",
     "setUp": "Prepari lokan ludon",
     "onlineTitle": "Ludi rete",
@@ -73,11 +73,23 @@
     "colorsTitle": "Koloroj kaj blokado",
     "colors": "Kun du ludantoj, ĉiu ludas du kolorojn. Kun tri, ĉiu ludas unu koloron plus ses neŭtralajn Viol-kartojn, kiuj neniam kalkuliĝas; luditaj neŭtralaj kartoj estas egale redividataj inter raŭndoj. Se la sekva ludanto ne povas meti sian karton, la raŭndo finiĝas: plej multe da vicoj de tri (kvar kun du ludantoj) venkas, kaj ĉe egaleco, la plej malalta sumo."
   },
+  "bot": {
+    "beginner": "Komencanto",
+    "easy": "Facila",
+    "medium": "Meza",
+    "hard": "Malfacila",
+    "delay": "Robota prokrasto (ms):",
+    "autoRestart": "Aŭto-rekomenci",
+    "difficulty": "Malfacileco",
+    "expert": "Spertula",
+    "forPlayer": "Roboto por {name}"
+  },
   "local": {
     "confirmAbandon": "Ĉu forlasi ĉi tiun ludon?",
     "newGame": "Nova ludo",
     "abandon": "Forlasi la ludon",
     "setupTitle": "Prepari lokan ludon",
+    "duelText": "En dupersona ludo, uzu la robotbutonon por lasi la komputilon ludi en tiu loko.",
     "setupText": "Ludu laŭvice per unu ekrano. Transdonu la aparaton al la poste nomita persono.",
     "start": "Komenci",
     "player": "Ludanto {n}"

@@ -78,7 +78,12 @@ pub fn Board(
     // Replay: finished games carry every move; `step` counts how many are shown.
     let replay = RwSignal::new(None::<usize>);
     let total = move || table.with(|table| table.moves.len());
-    let step = move || replay.get().unwrap_or_else(total);
+    let step = move || replay.get().unwrap_or_else(total).min(total());
+    Effect::new(move |_| {
+        if status.get() == Status::Playing {
+            replay.set(None);
+        }
+    });
     let live = move || step() == total();
     let shown_round = move || {
         table.with(|table| {
@@ -122,7 +127,14 @@ pub fn Board(
         })
     };
     let turn = move || table.with(|table| usize::from(table.turn));
-    let active = move || status.get() == Status::Playing && (local || seat() == Some(turn()));
+    let active = move || {
+        status.get() == Status::Playing
+            && (if local {
+                !busy.get()
+            } else {
+                seat() == Some(turn())
+            })
+    };
     let next_card = move || table.with(|table| table.next_card);
     let open = Memo::new(move |_| match next_card() {
         Some(card) if active() => board

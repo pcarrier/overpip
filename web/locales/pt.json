@@ -14,7 +14,7 @@
     "title": "Alinhe sua cor.",
     "pitch": "Um jogo de cartas para dois a quatro jogadores. Forme uma linha de cartas da sua cor e vença duas rodadas para levar a partida.",
     "localTitle": "Jogar localmente",
-    "localText": "Compartilhem uma tela e passem o aparelho a cada vez. A partida fica neste aparelho.",
+    "localText": "Jogue contra um robô ou compartilhe a tela com os amigos. A partida fica neste aparelho.",
     "continue": "Continuar partida local",
     "setUp": "Preparar uma partida local",
     "onlineTitle": "Jogar online",
@@ -73,11 +73,23 @@
     "colorsTitle": "Cores e bloqueio",
     "colors": "Com dois jogadores, cada um joga duas cores. Com três, cada um joga uma cor mais seis cartas Violeta neutras que nunca contam; as cartas neutras jogadas são redistribuídas igualmente entre as rodadas. Se o próximo jogador não puder colocar sua carta, a rodada termina: vence quem tiver mais linhas de três (quatro com dois jogadores) e, no empate, o menor total."
   },
+  "bot": {
+    "beginner": "Iniciante",
+    "easy": "Fácil",
+    "medium": "Médio",
+    "hard": "Difícil",
+    "delay": "Atraso do bot (ms):",
+    "autoRestart": "Auto-reinício",
+    "difficulty": "Dificuldade",
+    "expert": "Especialista",
+    "forPlayer": "Robô para {name}"
+  },
   "local": {
     "confirmAbandon": "Abandonar esta partida?",
     "newGame": "Nova partida",
     "abandon": "Abandonar partida",
     "setupTitle": "Preparar uma partida local",
+    "duelText": "Em partidas de dois jogadores, use o botão de robô para deixar o computador jogar naquele lugar.",
     "setupText": "Revezem-se numa só tela. Passem o aparelho para quem for nomeado a seguir.",
     "start": "Começar",
     "player": "Jogador {n}"

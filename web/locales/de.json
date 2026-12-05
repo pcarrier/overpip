@@ -14,7 +14,7 @@
     "title": "Bring deine Farbe in Reihe.",
     "pitch": "Ein Kartenspiel für zwei bis vier Personen. Lege eine Reihe von Karten deiner Farbe und gewinne zwei Runden, um die Partie zu holen.",
     "localTitle": "Lokal spielen",
-    "localText": "Teilt euch einen Bildschirm und reicht das Gerät nach jedem Zug weiter. Die Partie bleibt auf diesem Gerät.",
+    "localText": "Spielt gegen einen Bot oder teilt euch einen Bildschirm. Die Partie bleibt auf diesem Gerät.",
     "continue": "Lokale Partie fortsetzen",
     "setUp": "Lokale Partie einrichten",
     "onlineTitle": "Online spielen",
@@ -73,11 +73,23 @@
     "colorsTitle": "Farben und Blockade",
     "colors": "Zu zweit spielt jede Person zwei Farben. Zu dritt spielt jede Person eine Farbe plus sechs neutrale Violett-Karten, die nie zählen; gespielte neutrale Karten werden zwischen den Runden gleichmäßig neu verteilt. Kann die nächste Person ihre Karte nicht legen, endet die Runde: Die meisten Dreierreihen (zu zweit Viererreihen) gewinnen, bei Gleichstand die niedrigste Summe."
   },
+  "bot": {
+    "beginner": "Anfänger",
+    "easy": "Leicht",
+    "medium": "Mittel",
+    "hard": "Schwer",
+    "delay": "Bot-Verzögerung (ms):",
+    "autoRestart": "Automatisch neu starten",
+    "difficulty": "Schwierigkeit",
+    "expert": "Experte",
+    "forPlayer": "Bot für {name}"
+  },
   "local": {
     "confirmAbandon": "Diese Partie abbrechen?",
     "newGame": "Neue Partie",
     "abandon": "Partie abbrechen",
     "setupTitle": "Lokale Partie einrichten",
+    "duelText": "Im Spiel zu zweit könnt ihr mit der Robotertaste den jeweiligen Platz dem Computer überlassen.",
     "setupText": "Spielt abwechselnd an einem Bildschirm. Reicht das Gerät an die als Nächstes genannte Person weiter.",
     "start": "Partie starten",
     "player": "Person {n}"
