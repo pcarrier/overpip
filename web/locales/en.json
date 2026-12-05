@@ -89,8 +89,7 @@
     "newGame": "New game",
     "abandon": "Abandon game",
     "setupTitle": "Set up a local game",
-    "duelText": "In a two-player game, use a robot button to let the computer play that seat.",
-    "setupText": "Take turns on one screen. Pass the device to whoever is named next.",
+    "setupText": "Use a robot button to let the computer play that seat.",
     "start": "Start game",
     "player": "Player {n}"
   },

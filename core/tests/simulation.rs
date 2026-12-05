@@ -102,35 +102,47 @@ fn random_games_keep_every_invariant() {
 
 /// Alternate which seat the bot plays while preserving the deck seed.
 #[test]
-fn tactical_bot_beats_random_play_from_either_seat() {
-    use overpip_core::bot::{Difficulty, duel_move};
-    let mut wins = [0; 2];
-    for seed in 0..8 {
-        for (seat, wins) in wins.iter_mut().enumerate() {
-            let mut deck = Random(seed);
-            let mut bot = Random(31);
-            let mut opponent = Random(43);
-            let mut game = Game::new(2, &mut |n| deck.below(n));
-            while game.winner.is_none() {
-                let card = game.next_card().unwrap();
-                let index = if usize::from(game.turn) == seat {
-                    let off_board = game
-                        .covered
-                        .iter()
-                        .copied()
-                        .chain(game.rounds.iter().filter_map(|r| r.trophy));
-                    duel_move(&game.board, card, off_board, Difficulty::Hard, &mut |n| {
-                        bot.below(n)
-                    })
-                    .unwrap()
-                } else {
-                    let legal = targets(&game.board, card.rank);
-                    legal[opponent.below(legal.len())]
-                };
-                game.play(index, &mut |n| deck.below(n)).unwrap();
+fn tactical_bot_beats_random_play_from_every_seat() {
+    use overpip_core::bot::{Difficulty, choose_move};
+    for players in [2, 3, 4] {
+        let mut wins = vec![0; players];
+        for seed in 0..8 {
+            for (seat, wins) in wins.iter_mut().enumerate() {
+                let mut deck = Random(seed);
+                let mut bot = Random(31);
+                let mut opponent = Random(43);
+                let mut game = Game::new(players, &mut |n| deck.below(n));
+                while game.winner.is_none() {
+                    let card = game.next_card().unwrap();
+                    let index = if usize::from(game.turn) == seat {
+                        let off_board = game
+                            .covered
+                            .iter()
+                            .copied()
+                            .chain(game.rounds.iter().filter_map(|r| r.trophy));
+                        let sizes: Vec<_> = game.decks.iter().map(Vec::len).collect();
+                        choose_move(
+                            &game.board,
+                            card,
+                            off_board,
+                            seat,
+                            &sizes,
+                            Difficulty::Hard,
+                            &mut |n| bot.below(n),
+                        )
+                        .unwrap()
+                    } else {
+                        let legal = targets(&game.board, card.rank);
+                        legal[opponent.below(legal.len())]
+                    };
+                    game.play(index, &mut |n| deck.below(n)).unwrap();
+                }
+                *wins += usize::from(game.winner == Some(seat as u8));
             }
-            *wins += usize::from(game.winner == Some(seat as u8));
         }
+        assert!(
+            wins.iter().all(|&w| w >= 6),
+            "{players} players, wins by seat: {wins:?}"
+        );
     }
-    assert!(wins.into_iter().all(|w| w >= 6), "wins by seat: {wins:?}");
 }

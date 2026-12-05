@@ -1,11 +1,11 @@
-//! Local games share one device. Each seat in a duel can be played by a bot.
+//! Local games share one device. Any seat can be played by a bot.
 //! Browser storage keeps the game and bot preferences across reloads.
 
 use std::time::Duration;
 
 use leptos::prelude::*;
 use overpip_core::api::{MatchView, NICKNAME_MAX, Player, Status, Summary, Table};
-use overpip_core::bot::{Difficulty, duel_move};
+use overpip_core::bot::{Difficulty, choose_move};
 use overpip_core::rules::{Game, PLAYER_COUNTS, RecordedMove};
 use serde::{Deserialize, Serialize};
 
@@ -33,9 +33,7 @@ impl LocalGame {
     }
 
     fn bot_turn(&self, settings: BotSettings) -> bool {
-        self.game.players() == 2
-            && self.game.winner.is_none()
-            && settings.enabled[usize::from(self.game.turn)]
+        self.game.winner.is_none() && settings.enabled[usize::from(self.game.turn)]
     }
 
     fn bot_move(&self, difficulty: Difficulty) -> Option<usize> {
@@ -45,10 +43,13 @@ impl LocalGame {
             .iter()
             .copied()
             .chain(game.rounds.iter().filter_map(|r| r.trophy));
-        duel_move(
+        let deck_sizes: Vec<_> = game.decks.iter().map(Vec::len).collect();
+        choose_move(
             &game.board,
             game.next_card()?,
             off_board,
+            usize::from(game.turn),
+            &deck_sizes,
             difficulty,
             &mut random,
         )
@@ -166,15 +167,8 @@ pub fn LocalPage() -> impl IntoView {
     let started = move || current.with(Option::is_some);
     let bot_turn =
         move || current.with(|local| local.as_ref().is_some_and(|g| g.bot_turn(settings.get())));
-    let duel = move || current.with(|g| g.as_ref().is_some_and(|g| g.game.players() == 2));
     let seat_names = Signal::derive(move || {
-        current.with(|game| {
-            std::array::from_fn(|seat| {
-                game.as_ref()
-                    .map(|g| g.names[seat].clone())
-                    .unwrap_or_else(|| default_name(seat))
-            })
-        })
+        current.with(|g| g.as_ref().map(|g| g.names.clone()).unwrap_or_default())
     });
     let play = Callback::new(move |index: u16| {
         current.update(|local| {
@@ -192,11 +186,10 @@ pub fn LocalPage() -> impl IntoView {
         let prefs = settings.get();
         let pending = current.with(|local| {
             local.as_ref().is_some_and(|g| {
-                g.game.players() == 2
-                    && (g.bot_turn(prefs)
-                        || (g.game.winner.is_some()
-                            && prefs.auto_restart
-                            && prefs.enabled.contains(&true)))
+                g.bot_turn(prefs)
+                    || (g.game.winner.is_some()
+                        && prefs.auto_restart
+                        && prefs.any_enabled(g.game.players()))
             })
         });
         if !pending {
@@ -250,9 +243,7 @@ pub fn LocalPage() -> impl IntoView {
                     busy=Signal::derive(bot_turn)
                     on_play=play
                     extra=ViewFn::from(move || view! {
-                        <Show when=duel>
-                            <BotControls settings=settings names=seat_names />
-                        </Show>
+                        <BotControls settings=settings names=seat_names />
                     })
                     local=true
                 />
@@ -293,9 +284,10 @@ fn Setup(current: RwSignal<Option<LocalGame>>, settings: RwSignal<BotSettings>) 
     };
 
     view! {
-        <form class="panel local-setup" on:submit=start>
+        // The delay control accepts any whole millisecond and uses a 100 ms spinner step.
+        <form novalidate class="panel local-setup" on:submit=start>
             <h1>{move || t("local.setupTitle")}</h1>
-            <p>{move || t(if capacity.get() == 2 { "local.duelText" } else { "local.setupText" })}</p>
+            <p>{move || t("local.setupText")}</p>
             <div class="segments" role="group" aria-label=move || t("lobby.playerCount")>
                 {PLAYER_COUNTS.map(|count| {
                     let count = usize::from(count);
@@ -329,9 +321,7 @@ fn Setup(current: RwSignal<Option<LocalGame>>, settings: RwSignal<BotSettings>) 
                     </Show>
                 }).collect_view()}
             </div>
-            <Show when=move || capacity.get() == 2>
-                <BotControls settings=settings names=Signal::derive(move || std::array::from_fn(|seat| seat_name(names, seat))) />
-            </Show>
+            <BotControls settings=settings names=Signal::derive(move || (0..capacity.get()).map(|seat| seat_name(names, seat)).collect()) />
             <button class="primary" type="submit"><crate::Icon name="play" />{move || t("local.start")}</button>
         </form>
     }

@@ -89,8 +89,7 @@
     "newGame": "Neue Partie",
     "abandon": "Partie abbrechen",
     "setupTitle": "Lokale Partie einrichten",
-    "duelText": "Im Spiel zu zweit könnt ihr mit der Robotertaste den jeweiligen Platz dem Computer überlassen.",
-    "setupText": "Spielt abwechselnd an einem Bildschirm. Reicht das Gerät an die als Nächstes genannte Person weiter.",
+    "setupText": "Mit der Robotertaste könnt ihr den jeweiligen Platz dem Computer überlassen.",
     "start": "Partie starten",
     "player": "Person {n}"
   },

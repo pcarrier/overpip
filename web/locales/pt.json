@@ -89,8 +89,7 @@
     "newGame": "Nova partida",
     "abandon": "Abandonar partida",
     "setupTitle": "Preparar uma partida local",
-    "duelText": "Em partidas de dois jogadores, use o botão de robô para deixar o computador jogar naquele lugar.",
-    "setupText": "Revezem-se numa só tela. Passem o aparelho para quem for nomeado a seguir.",
+    "setupText": "Use o botão de robô para deixar o computador jogar naquele lugar.",
     "start": "Começar",
     "player": "Jogador {n}"
   },

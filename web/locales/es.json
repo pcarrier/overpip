@@ -89,8 +89,7 @@
     "newGame": "Nueva partida",
     "abandon": "Abandonar partida",
     "setupTitle": "Preparar una partida local",
-    "duelText": "En las partidas de dos, pulsad el botón de robot de un jugador para que juegue el ordenador.",
-    "setupText": "Jugad por turnos en una sola pantalla. Pasad el dispositivo a quien se nombre a continuación.",
+    "setupText": "Pulsad el botón de robot de un jugador para que juegue el ordenador.",
     "start": "Empezar",
     "player": "Jugador {n}"
   },

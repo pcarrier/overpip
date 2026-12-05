@@ -156,6 +156,10 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .bot-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .bot-group { display: flex; align-items: center; gap: .25rem; --accent: var(--azure); }
 .bot-group:nth-child(2) { --accent: #ff5a4a; }
+.multiplayer .bot-group:nth-child(1) { --accent: var(--ember); }
+.multiplayer .bot-group:nth-child(2) { --accent: var(--gold); }
+.multiplayer .bot-group:nth-child(3) { --accent: var(--azure); }
+.multiplayer .bot-group:nth-child(4) { --accent: var(--violet); }
 .bot-controls button, .bot-controls select {
   appearance: none; cursor: pointer; color: inherit; background: var(--quiet-bg);
   border: 1px solid var(--control-line); border-radius: .55rem;
@@ -170,7 +174,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .bot-controls .action-icon { vertical-align: -.125em; }
 .bot-controls > button .action-icon { width: 1em; }
 .bot-group button, .bot-group select { border-color: var(--accent); color: var(--accent); }
-.bot-group button[aria-pressed="true"] { background-color: color-mix(in srgb, var(--accent) 25%, transparent); }
+.bot-group button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
 .bot-controls > button[aria-pressed="true"] { background: #363d42; border-color: #f3f2ee; }
 .bot-controls button:hover, .bot-controls select:hover { border-color: var(--accent); }
 .bot-controls select:focus-visible { outline: 2px solid white; outline-offset: 3px; }

@@ -89,8 +89,7 @@
     "newGame": "Nouvelle partie",
     "abandon": "Abandonner la partie",
     "setupTitle": "Préparer une partie locale",
-    "duelText": "À deux, utilisez le bouton robot d’une place pour la confier à l’ordinateur.",
-    "setupText": "Jouez à tour de rôle sur un seul écran. Passez l’appareil à la personne nommée ensuite.",
+    "setupText": "Utilisez le bouton robot d’une place pour la confier à l’ordinateur.",
     "start": "Commencer",
     "player": "Joueur·euse {n}"
   },

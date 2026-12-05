@@ -26,7 +26,7 @@ pub const ROUNDS_TO_WIN: usize = 2;
 pub const PLAYER_COUNTS: [u8; 3] = [2, 3, 4];
 pub const COLOR_NAMES: [&str; 4] = ["Ember", "Gold", "Azure", "Violet"];
 /// With three players, the fourth color belongs to nobody.
-const NEUTRAL: u8 = 3;
+pub(crate) const NEUTRAL: u8 = 3;
 const NEUTRAL_PER_PLAYER: usize = 6;
 pub(crate) const DIRECTIONS: [(isize, isize); 4] = [(0, 1), (1, 0), (1, 1), (1, -1)];
 
@@ -130,7 +130,7 @@ pub fn owner_of(players: usize, color: u8) -> Option<usize> {
 }
 
 /// Cards in a winning line.
-pub fn line_length(players: usize) -> usize {
+pub const fn line_length(players: usize) -> usize {
     if players == 2 { 5 } else { 4 }
 }
 

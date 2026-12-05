@@ -89,8 +89,7 @@
     "newGame": "Nova ludo",
     "abandon": "Forlasi la ludon",
     "setupTitle": "Prepari lokan ludon",
-    "duelText": "En dupersona ludo, uzu la robotbutonon por lasi la komputilon ludi en tiu loko.",
-    "setupText": "Ludu laŭvice per unu ekrano. Transdonu la aparaton al la poste nomita persono.",
+    "setupText": "Uzu la robotbutonon por lasi la komputilon ludi en tiu loko.",
     "start": "Komenci",
     "player": "Ludanto {n}"
   },
