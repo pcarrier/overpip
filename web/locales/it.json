@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "code": "Codice (0BSD)",
+    "main": "Navigazione principale",
+    "local": "Locale",
+    "online": "Online",
+    "account": "Account",
+    "language": "Lingua",
+    "howToPlay": "Come si gioca",
+    "dismiss": "Chiudi"
+  },
+  "home": {
+    "title": "Allinea il tuo colore.",
+    "pitch": "Un gioco di carte da due a quattro giocatori. Forma una fila di carte del tuo colore e vinci due round per aggiudicarti la partita.",
+    "localTitle": "Gioca in locale",
+    "localText": "Condividete uno schermo e passatevi il dispositivo a ogni turno. La partita resta su questo dispositivo.",
+    "continue": "Continua la partita locale",
+    "setUp": "Prepara una partita locale",
+    "onlineTitle": "Gioca online",
+    "onlineText": "Giocate su dispositivi separati. Condividi un link con gli amici o unisciti a un tavolo aperto.",
+    "openLobby": "Apri la sala online"
+  },
+  "game": {
+    "back": "Torna alla sala online",
+    "unavailable": "Partita non disponibile.",
+    "loading": "Caricamento della partita…",
+    "title": "Partita a {count} giocatori",
+    "seats": "{filled} posti su {capacity} occupati · {names}",
+    "waiting": "In attesa di altri giocatori. Condividi questa pagina per invitare qualcuno.",
+    "join": "Unisciti alla partita"
+  },
+  "lobby": {
+    "title": "Gioca online",
+    "text": "Avvia una partita per invitare gli amici, o unisciti a un tavolo aperto.",
+    "yours": "Le tue partite",
+    "loadingYours": "Caricamento delle tue partite…",
+    "noneYours": "Non hai partite online in corso.",
+    "resume": "Riprendi",
+    "playerCount": "Numero di giocatori",
+    "players": " giocatori",
+    "quick": "Trova una partita",
+    "create": "Crea partita online",
+    "public": "Partite pubbliche",
+    "noOthers": "Nessun'altra partita in questa pagina.",
+    "watch": "Guarda",
+    "view": "Vedi",
+    "more": "Altre partite",
+    "history": "Cronologia",
+    "noHistory": "Le partite concluse appariranno qui. Aprine una per rivedere ogni mossa.",
+    "finished": "Conclusa",
+    "won": "Ha vinto {name}",
+    "replay": "Rivedi",
+    "older": "Partite precedenti"
+  },
+  "account": {
+    "nickname": "Soprannome",
+    "save": "Salva soprannome",
+    "passkeyText": "Conserva le tue partite e accedi da un altro dispositivo con una passkey.",
+    "createPasskey": "Crea passkey",
+    "signIn": "Accedi",
+    "signOut": "Esci"
+  },
+  "rules": {
+    "title": "Come si gioca",
+    "placeTitle": "Posa una carta",
+    "place": "Ogni mazzo contiene due carte di ogni valore da 1 a 9 per colore. Al tuo turno, scopri la carta in cima al tuo mazzo. La prima carta di un round va al centro. Le successive devono toccare una carta su un lato o un angolo, e lo schema deve stare in 6×6.",
+    "tryCover": "Prova a posare un 7 su un 3",
+    "coverTitle": "Copri una carta più bassa",
+    "cover": "Puoi anche giocare su una carta di valore strettamente inferiore, di qualsiasi colore. Un 7 può coprire un 3.",
+    "winTitle": "Vinci i round",
+    "win": "Allinea quattro carte di uno stesso colore (cinque in due) in orizzontale, verticale o diagonale per vincere il round. Chi vince mette da parte la carta più alta di quella fila per il resto della partita. Tutto il resto torna nel mazzo del proprietario, e chi ha vinto inizia il round successivo. Vinci due round per vincere la partita.",
+    "colorsTitle": "Colori e blocco",
+    "colors": "In due, ciascuno gioca due colori. In tre, ciascuno gioca un colore più sei carte Viola neutrali che non contano mai; le carte neutrali giocate vengono ridistribuite in parti uguali tra un round e l'altro. Se il giocatore successivo non può posare la sua carta, il round finisce: vince chi ha più file da tre (da quattro in due) e, in caso di parità, il totale più basso."
+  },
+  "local": {
+    "confirmAbandon": "Abbandonare questa partita?",
+    "newGame": "Nuova partita",
+    "abandon": "Abbandona partita",
+    "setupTitle": "Prepara una partita locale",
+    "setupText": "Giocate a turno su un solo schermo. Passate il dispositivo a chi viene nominato dopo.",
+    "start": "Inizia",
+    "player": "Giocatore {n}"
+  },
+  "board": {
+    "label": "Tavolo di gioco",
+    "empty": "vuota",
+    "wins": "{name} vince la partita",
+    "yourTurn": "Round {round} · Tocca a te",
+    "toPlay": "Round {round} · Tocca a {name}",
+    "previous": "Precedente",
+    "next": "Successiva",
+    "replayStatus": "Round {round} · mossa {step} / {total}",
+    "replayMove": "Mossa mostrata",
+    "hint": "Gioca la carta scoperta su una casella evidenziata. Allineane {length} dello stesso colore per vincere il round.",
+    "theirCard": "Carta di {name}: {card}",
+    "yourCard": "La tua carta: {card}",
+    "players": "Giocatori",
+    "you": " (tu)",
+    "standing": "Round: {wins}/{needed} · Carte: {cards}",
+    "neutral": "Le carte {color} sono neutrali e non contano mai per le file.",
+    "rounds": "Round"
+  },
+  "presence": {
+    "online": "Online",
+    "offline": "Offline",
+    "watching": "Spettatori: {count}",
+    "here": "Su questa pagina",
+    "inVoice": "Su questa pagina, in chat vocale"
+  },
+  "voice": {
+    "label": "Chat vocale",
+    "start": "Avvia la chat vocale",
+    "end": "Esci dalla chat vocale",
+    "mute": "Disattiva il microfono",
+    "unmute": "Riattiva il microfono",
+    "connecting": "Connessione…",
+    "micError": "Il microfono non è disponibile."
+  },
+  "round": {
+    "tie": "Round {round}: bloccato in parità, nessuno segna.",
+    "line": "Round {round}: {name} ha completato una fila.",
+    "blocked": "Round {round}: bloccato. {name} vince per file corte ({lines}, per {points}).",
+    "kept": "{name} tiene {card}."
+  },
+  "card": "{color} {rank}",
+  "colors": {
+    "0": "Brace",
+    "1": "Oro",
+    "2": "Azzurro",
+    "3": "Viola"
+  },
+  "errors": {
+    "UNAVAILABLE": "Overpip non è raggiungibile. Nuovo tentativo…",
+    "PASSKEYS_UNSUPPORTED": "Questo browser non supporta le passkey.",
+    "PASSKEY_CANCELLED": "La richiesta della passkey è stata annullata.",
+    "PASSKEY_INVALID": "Non è stato possibile verificare la passkey.",
+    "PASSKEY_UNKNOWN": "Passkey non riconosciuta.",
+    "CEREMONY_EXPIRED": "La richiesta della passkey è scaduta. Ricomincia.",
+    "ALREADY_REGISTERED": "Questo account ha già una passkey.",
+    "INVALID_NAME": "Scegli un soprannome da 1 a {max} caratteri.",
+    "INVALID_CAPACITY": "Scegli due, tre o quattro giocatori.",
+    "NOT_FOUND": "Partita non trovata.",
+    "STARTED": "Questa partita è già iniziata.",
+    "NOT_YOUR_TURN": "Non è il tuo turno.",
+    "NO_CARD": "Non hai carte da giocare.",
+    "FINISHED": "La partita è finita.",
+    "SQUARE": "La tua carta non può andare lì."
+  }
+}

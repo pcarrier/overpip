@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "code": "Quellcode (0BSD)",
+    "main": "Hauptnavigation",
+    "local": "Lokal",
+    "online": "Online",
+    "account": "Konto",
+    "language": "Sprache",
+    "howToPlay": "Spielregeln",
+    "dismiss": "Schließen"
+  },
+  "home": {
+    "title": "Bring deine Farbe in Reihe.",
+    "pitch": "Ein Kartenspiel für zwei bis vier Personen. Lege eine Reihe von Karten deiner Farbe und gewinne zwei Runden, um die Partie zu holen.",
+    "localTitle": "Lokal spielen",
+    "localText": "Teilt euch einen Bildschirm und reicht das Gerät nach jedem Zug weiter. Die Partie bleibt auf diesem Gerät.",
+    "continue": "Lokale Partie fortsetzen",
+    "setUp": "Lokale Partie einrichten",
+    "onlineTitle": "Online spielen",
+    "onlineText": "Spielt auf getrennten Geräten. Teile einen Link mit Freunden oder setz dich an einen offenen Tisch.",
+    "openLobby": "Online-Lobby öffnen"
+  },
+  "game": {
+    "back": "Zurück zur Online-Lobby",
+    "unavailable": "Partie nicht verfügbar.",
+    "loading": "Partie wird geladen…",
+    "title": "Partie für {count} Personen",
+    "seats": "{filled} von {capacity} Plätzen besetzt · {names}",
+    "waiting": "Warte auf weitere Mitspielende. Teile diese Seite, um jemanden einzuladen.",
+    "join": "Partie beitreten"
+  },
+  "lobby": {
+    "title": "Online spielen",
+    "text": "Starte eine Partie, um Freunde einzuladen, oder setz dich an einen offenen Tisch.",
+    "yours": "Deine Partien",
+    "loadingYours": "Deine Partien werden geladen…",
+    "noneYours": "Du hast keine laufenden Online-Partien.",
+    "resume": "Fortsetzen",
+    "playerCount": "Anzahl der Personen",
+    "players": " Personen",
+    "quick": "Partie finden",
+    "create": "Online-Partie erstellen",
+    "public": "Öffentliche Partien",
+    "noOthers": "Keine weiteren Partien auf dieser Seite.",
+    "watch": "Zuschauen",
+    "view": "Ansehen",
+    "more": "Weitere Partien",
+    "history": "Verlauf",
+    "noHistory": "Beendete Partien erscheinen hier. Öffne eine, um jeden Zug nachzuspielen.",
+    "finished": "Beendet",
+    "won": "Sieg: {name}",
+    "replay": "Nachspielen",
+    "older": "Ältere Partien"
+  },
+  "account": {
+    "nickname": "Spitzname",
+    "save": "Spitznamen speichern",
+    "passkeyText": "Behalte deine Partien und melde dich mit einem Passkey auf einem anderen Gerät an.",
+    "createPasskey": "Passkey erstellen",
+    "signIn": "Anmelden",
+    "signOut": "Abmelden"
+  },
+  "rules": {
+    "title": "Spielregeln",
+    "placeTitle": "Karte legen",
+    "place": "Jeder Stapel enthält pro Farbe zwei Karten jedes Werts von 1 bis 9. Bist du am Zug, deckst du die oberste Karte deines Stapels auf. Die erste Karte einer Runde kommt in die Mitte. Spätere Karten müssen eine Karte an einer Kante oder Ecke berühren, und die Auslage muss in 6×6 passen.",
+    "tryCover": "Leg probehalber eine 7 auf eine 3",
+    "coverTitle": "Niedrigere Karte überdecken",
+    "cover": "Du kannst auch auf eine Karte mit echt niedrigerem Wert spielen, egal welcher Farbe. Eine 7 kann eine 3 überdecken.",
+    "winTitle": "Runden gewinnen",
+    "win": "Lege vier Karten einer Farbe (zu zweit fünf) waagerecht, senkrecht oder diagonal in eine Reihe, um die Runde zu gewinnen. Wer gewinnt, legt die höchste Karte dieser Reihe für den Rest der Partie beiseite. Alles andere geht in den Stapel der jeweiligen Besitzer zurück, und wer gewonnen hat, beginnt die nächste Runde. Wer zwei Runden gewinnt, gewinnt die Partie.",
+    "colorsTitle": "Farben und Blockade",
+    "colors": "Zu zweit spielt jede Person zwei Farben. Zu dritt spielt jede Person eine Farbe plus sechs neutrale Violett-Karten, die nie zählen; gespielte neutrale Karten werden zwischen den Runden gleichmäßig neu verteilt. Kann die nächste Person ihre Karte nicht legen, endet die Runde: Die meisten Dreierreihen (zu zweit Viererreihen) gewinnen, bei Gleichstand die niedrigste Summe."
+  },
+  "local": {
+    "confirmAbandon": "Diese Partie abbrechen?",
+    "newGame": "Neue Partie",
+    "abandon": "Partie abbrechen",
+    "setupTitle": "Lokale Partie einrichten",
+    "setupText": "Spielt abwechselnd an einem Bildschirm. Reicht das Gerät an die als Nächstes genannte Person weiter.",
+    "start": "Partie starten",
+    "player": "Person {n}"
+  },
+  "board": {
+    "label": "Spielfeld",
+    "empty": "leer",
+    "wins": "Sieg der Partie: {name}",
+    "yourTurn": "Runde {round} · Du bist am Zug",
+    "toPlay": "Runde {round} · {name} ist am Zug",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "replayStatus": "Runde {round} · Zug {step} / {total}",
+    "replayMove": "Angezeigter Zug",
+    "hint": "Lege deine aufgedeckte Karte auf ein hervorgehobenes Feld. Bring {length} einer Farbe in Reihe, um die Runde zu gewinnen.",
+    "theirCard": "Karte von {name}: {card}",
+    "yourCard": "Deine Karte: {card}",
+    "players": "Mitspielende",
+    "you": " (du)",
+    "standing": "Runden: {wins}/{needed} · Karten: {cards}",
+    "neutral": "Karten der Farbe {color} sind neutral und zählen nie für Reihen.",
+    "rounds": "Runden"
+  },
+  "presence": {
+    "online": "Verbunden",
+    "offline": "Getrennt",
+    "watching": "Zuschauende: {count}",
+    "here": "Auf dieser Seite",
+    "inVoice": "Auf dieser Seite, im Sprachchat"
+  },
+  "voice": {
+    "label": "Sprachchat",
+    "start": "Sprachchat starten",
+    "end": "Sprachchat beenden",
+    "mute": "Mikrofon stummschalten",
+    "unmute": "Mikrofon einschalten",
+    "connecting": "Verbinde…",
+    "micError": "Das Mikrofon ist nicht verfügbar."
+  },
+  "round": {
+    "tie": "Runde {round}: blockiert mit Gleichstand, niemand punktet.",
+    "line": "Runde {round}: {name} vervollständigt eine Reihe.",
+    "blocked": "Runde {round}: blockiert. {name} gewinnt nach kurzen Reihen ({lines}, Wert {points}).",
+    "kept": "{name} behält {card}."
+  },
+  "card": "{color} {rank}",
+  "colors": {
+    "0": "Glut",
+    "1": "Gold",
+    "2": "Azur",
+    "3": "Violett"
+  },
+  "errors": {
+    "UNAVAILABLE": "Overpip ist nicht erreichbar. Neuer Versuch…",
+    "PASSKEYS_UNSUPPORTED": "Dieser Browser unterstützt keine Passkeys.",
+    "PASSKEY_CANCELLED": "Die Passkey-Anfrage wurde abgebrochen.",
+    "PASSKEY_INVALID": "Der Passkey konnte nicht überprüft werden.",
+    "PASSKEY_UNKNOWN": "Passkey nicht erkannt.",
+    "CEREMONY_EXPIRED": "Die Passkey-Anfrage ist abgelaufen. Bitte neu beginnen.",
+    "ALREADY_REGISTERED": "Dieses Konto hat bereits einen Passkey.",
+    "INVALID_NAME": "Wähle einen Spitznamen mit 1–{max} Zeichen.",
+    "INVALID_CAPACITY": "Wähle zwei, drei oder vier Personen.",
+    "NOT_FOUND": "Partie nicht gefunden.",
+    "STARTED": "Diese Partie hat bereits begonnen.",
+    "NOT_YOUR_TURN": "Du bist nicht am Zug.",
+    "NO_CARD": "Du hast keine Karte zum Spielen.",
+    "FINISHED": "Die Partie ist vorbei.",
+    "SQUARE": "Deine Karte kann dort nicht hin."
+  }
+}

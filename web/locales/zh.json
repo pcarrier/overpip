@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "code": "源代码 (0BSD)",
+    "main": "主导航",
+    "local": "本地",
+    "online": "在线",
+    "account": "账户",
+    "language": "语言",
+    "howToPlay": "玩法",
+    "dismiss": "关闭"
+  },
+  "home": {
+    "title": "让你的颜色连成一线。",
+    "pitch": "适合二至四人的纸牌游戏。用自己颜色的牌连成一线，先赢两局即赢得整场游戏。",
+    "localTitle": "本地游戏",
+    "localText": "共用一个屏幕，每回合轮流传递设备。游戏保存在本设备上。",
+    "continue": "继续本地游戏",
+    "setUp": "开始本地游戏",
+    "onlineTitle": "在线游戏",
+    "onlineText": "在各自的设备上游戏。把链接分享给好友，或加入开放的牌桌。",
+    "openLobby": "打开在线大厅"
+  },
+  "game": {
+    "back": "返回在线大厅",
+    "unavailable": "无法打开该游戏。",
+    "loading": "正在加载游戏…",
+    "title": "{count}人局",
+    "seats": "已坐满 {filled}/{capacity} 个座位 · {names}",
+    "waiting": "正在等待更多玩家。分享此页面来邀请别人。",
+    "join": "加入游戏"
+  },
+  "lobby": {
+    "title": "在线游戏",
+    "text": "创建一局游戏邀请好友，或加入开放的牌桌。",
+    "yours": "我的游戏",
+    "loadingYours": "正在加载我的游戏…",
+    "noneYours": "你没有进行中的在线游戏。",
+    "resume": "继续",
+    "playerCount": "人数",
+    "players": "人",
+    "quick": "寻找游戏",
+    "create": "创建在线游戏",
+    "public": "公开游戏",
+    "noOthers": "本页没有其他游戏。",
+    "watch": "观战",
+    "view": "查看",
+    "more": "更多游戏",
+    "history": "历史对局",
+    "noHistory": "已结束的游戏会显示在这里。打开即可回放每一步。",
+    "finished": "已结束",
+    "won": "{name} 获胜",
+    "replay": "回放",
+    "older": "更早的游戏"
+  },
+  "account": {
+    "nickname": "昵称",
+    "save": "保存昵称",
+    "passkeyText": "创建通行密钥，即可保留游戏并在其他设备上登录。",
+    "createPasskey": "创建通行密钥",
+    "signIn": "登录",
+    "signOut": "退出登录"
+  },
+  "rules": {
+    "title": "玩法",
+    "placeTitle": "放牌",
+    "place": "每副牌中，每种颜色的 1 至 9 各有两张。轮到你时，翻开自己牌堆顶的牌。每局的第一张牌放在中央。之后的牌必须与已有的牌边或角相接，且整体须在 6×6 范围内。",
+    "tryCover": "试着把 7 放在 3 上",
+    "coverTitle": "覆盖较小的牌",
+    "cover": "你也可以把牌放在点数严格更小的牌上，不论颜色。7 可以覆盖 3。",
+    "winTitle": "赢得一局",
+    "win": "将同一颜色的四张牌（二人局为五张）横、竖或斜连成一线即赢得本局。胜者将这条线上最大的牌留到整场游戏结束。其余的牌都回到各自主人的牌堆，由胜者开始下一局。先赢两局即赢得整场游戏。",
+    "colorsTitle": "颜色与封堵",
+    "colors": "二人局中，每人使用两种颜色。三人局中，每人使用一种颜色，外加六张从不计入连线的中立紫色牌；打出的中立牌在每局之间重新平分。如果下一位玩家无法放牌，本局结束：三张连线（二人局为四张）最多者获胜，若相同则总点数较小者获胜。"
+  },
+  "local": {
+    "confirmAbandon": "放弃这局游戏？",
+    "newGame": "新游戏",
+    "abandon": "放弃游戏",
+    "setupTitle": "开始本地游戏",
+    "setupText": "在同一个屏幕上轮流游戏。把设备交给下一位被点名的玩家。",
+    "start": "开始",
+    "player": "玩家 {n}"
+  },
+  "board": {
+    "label": "牌桌",
+    "empty": "空",
+    "wins": "{name} 赢得整场游戏",
+    "yourTurn": "第 {round} 局 · 轮到你",
+    "toPlay": "第 {round} 局 · 轮到 {name}",
+    "previous": "上一步",
+    "next": "下一步",
+    "replayStatus": "第 {round} 局 · 第 {step}/{total} 步",
+    "replayMove": "当前显示的一步",
+    "hint": "把翻开的牌放在高亮的格子上。将同一颜色的 {length} 张连成一线即赢得本局。",
+    "theirCard": "{name} 的牌：{card}",
+    "yourCard": "你的牌：{card}",
+    "players": "玩家",
+    "you": "（你）",
+    "standing": "局数 {wins}/{needed} · 牌 {cards} 张",
+    "neutral": "{color}牌为中立牌，从不计入连线。",
+    "rounds": "各局"
+  },
+  "presence": {
+    "online": "已连接",
+    "offline": "未连接",
+    "watching": "观战 {count} 人",
+    "here": "在此页面",
+    "inVoice": "在此页面（语音聊天中）"
+  },
+  "voice": {
+    "label": "语音聊天",
+    "start": "开始语音聊天",
+    "end": "结束语音聊天",
+    "mute": "关闭麦克风",
+    "unmute": "打开麦克风",
+    "connecting": "正在连接…",
+    "micError": "无法使用麦克风。"
+  },
+  "round": {
+    "tie": "第 {round} 局：封堵且平局，无人得分。",
+    "line": "第 {round} 局：{name} 连成一线。",
+    "blocked": "第 {round} 局：封堵。{name} 凭短连线获胜（{lines} 条，共 {points} 点）。",
+    "kept": "{name} 留下了{card}。"
+  },
+  "card": "{color}{rank}",
+  "colors": {
+    "0": "焰",
+    "1": "金",
+    "2": "蓝",
+    "3": "紫"
+  },
+  "errors": {
+    "UNAVAILABLE": "无法连接 Overpip，正在重试…",
+    "PASSKEYS_UNSUPPORTED": "此浏览器不支持通行密钥。",
+    "PASSKEY_CANCELLED": "通行密钥请求已取消。",
+    "PASSKEY_INVALID": "无法验证通行密钥。",
+    "PASSKEY_UNKNOWN": "无法识别该通行密钥。",
+    "CEREMONY_EXPIRED": "通行密钥请求已过期，请重新开始。",
+    "ALREADY_REGISTERED": "此账户已有通行密钥。",
+    "INVALID_NAME": "请选择 1 至 {max} 个字符的昵称。",
+    "INVALID_CAPACITY": "请选择二人、三人或四人。",
+    "NOT_FOUND": "找不到该游戏。",
+    "STARTED": "这局游戏已经开始了。",
+    "NOT_YOUR_TURN": "还没轮到你。",
+    "NO_CARD": "你没有可出的牌。",
+    "FINISHED": "游戏已经结束。",
+    "SQUARE": "你的牌不能放在那里。"
+  }
+}

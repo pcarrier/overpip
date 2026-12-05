@@ -1,0 +1,16 @@
+[package]
+name = "overpip-core"
+description = "Overpip's rules and wire types, shared by the Flower module and the browser."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+# Storage and wire types for the Flower module.
+flower = ["dep:flower-sdk"]
+# JSON decoding for the browser.
+serde = ["dep:serde"]
+
+[dependencies]
+flower-sdk = { workspace = true, optional = true }
+serde = { workspace = true, optional = true }

@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: overpip
+  namespace: overpip
+spec:
+  selector:
+    app: overpip-ha
+  ports:
+    - port: 80
+      targetPort: http
+---
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  name: overpip
+  namespace: overpip
+spec:
+  parentRefs:
+    - name: public
+      namespace: kube-system
+      sectionName: overpip-https
+  hostnames:
+    - overpip.cc.me
+  rules:
+    - backendRefs:
+        - name: overpip
+          port: 80

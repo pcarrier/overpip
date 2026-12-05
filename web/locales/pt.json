@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "code": "Código (0BSD)",
+    "main": "Navegação principal",
+    "local": "Local",
+    "online": "Online",
+    "account": "Conta",
+    "language": "Idioma",
+    "howToPlay": "Como jogar",
+    "dismiss": "Fechar"
+  },
+  "home": {
+    "title": "Alinhe sua cor.",
+    "pitch": "Um jogo de cartas para dois a quatro jogadores. Forme uma linha de cartas da sua cor e vença duas rodadas para levar a partida.",
+    "localTitle": "Jogar localmente",
+    "localText": "Compartilhem uma tela e passem o aparelho a cada vez. A partida fica neste aparelho.",
+    "continue": "Continuar partida local",
+    "setUp": "Preparar uma partida local",
+    "onlineTitle": "Jogar online",
+    "onlineText": "Joguem em aparelhos separados. Compartilhe um link com amigos ou entre numa mesa aberta.",
+    "openLobby": "Abrir o salão online"
+  },
+  "game": {
+    "back": "Voltar ao salão online",
+    "unavailable": "Partida indisponível.",
+    "loading": "Carregando partida…",
+    "title": "Partida de {count} jogadores",
+    "seats": "{filled} de {capacity} lugares ocupados · {names}",
+    "waiting": "Aguardando mais jogadores. Compartilhe esta página para convidar alguém.",
+    "join": "Entrar na partida"
+  },
+  "lobby": {
+    "title": "Jogar online",
+    "text": "Comece uma partida para convidar amigos, ou entre numa mesa aberta.",
+    "yours": "Suas partidas",
+    "loadingYours": "Carregando suas partidas…",
+    "noneYours": "Você não tem partidas online em andamento.",
+    "resume": "Continuar",
+    "playerCount": "Número de jogadores",
+    "players": " jogadores",
+    "quick": "Encontrar partida",
+    "create": "Criar partida online",
+    "public": "Partidas públicas",
+    "noOthers": "Nenhuma outra partida nesta página.",
+    "watch": "Assistir",
+    "view": "Ver",
+    "more": "Mais partidas",
+    "history": "Histórico",
+    "noHistory": "As partidas terminadas aparecerão aqui. Abra uma para rever cada jogada.",
+    "finished": "Terminada",
+    "won": "{name} venceu",
+    "replay": "Rever",
+    "older": "Partidas anteriores"
+  },
+  "account": {
+    "nickname": "Apelido",
+    "save": "Salvar apelido",
+    "passkeyText": "Mantenha suas partidas e entre em outro aparelho com uma chave de acesso.",
+    "createPasskey": "Criar chave de acesso",
+    "signIn": "Entrar",
+    "signOut": "Sair"
+  },
+  "rules": {
+    "title": "Como jogar",
+    "placeTitle": "Colocar uma carta",
+    "place": "Cada baralho tem duas cartas de cada valor de 1 a 9 por cor. Na sua vez, revele a carta do topo do seu baralho. A primeira carta de uma rodada vai no centro. As seguintes precisam tocar uma carta por um lado ou um canto, e o conjunto precisa caber em 6×6.",
+    "tryCover": "Tente colocar um 7 sobre um 3",
+    "coverTitle": "Cobrir uma carta menor",
+    "cover": "Você também pode jogar sobre uma carta de valor estritamente menor, de qualquer cor. Um 7 pode cobrir um 3.",
+    "winTitle": "Vencer rodadas",
+    "win": "Alinhe quatro cartas de uma mesma cor (cinco com dois jogadores) na horizontal, vertical ou diagonal para vencer a rodada. Quem vence guarda a carta mais alta dessa linha pelo resto da partida. Todo o resto volta ao baralho do dono, e quem venceu começa a próxima rodada. Vença duas rodadas para vencer a partida.",
+    "colorsTitle": "Cores e bloqueio",
+    "colors": "Com dois jogadores, cada um joga duas cores. Com três, cada um joga uma cor mais seis cartas Violeta neutras que nunca contam; as cartas neutras jogadas são redistribuídas igualmente entre as rodadas. Se o próximo jogador não puder colocar sua carta, a rodada termina: vence quem tiver mais linhas de três (quatro com dois jogadores) e, no empate, o menor total."
+  },
+  "local": {
+    "confirmAbandon": "Abandonar esta partida?",
+    "newGame": "Nova partida",
+    "abandon": "Abandonar partida",
+    "setupTitle": "Preparar uma partida local",
+    "setupText": "Revezem-se numa só tela. Passem o aparelho para quem for nomeado a seguir.",
+    "start": "Começar",
+    "player": "Jogador {n}"
+  },
+  "board": {
+    "label": "Tabuleiro",
+    "empty": "vazia",
+    "wins": "{name} vence a partida",
+    "yourTurn": "Rodada {round} · Sua vez",
+    "toPlay": "Rodada {round} · Vez de {name}",
+    "previous": "Anterior",
+    "next": "Próxima",
+    "replayStatus": "Rodada {round} · jogada {step} / {total}",
+    "replayMove": "Jogada exibida",
+    "hint": "Jogue sua carta revelada numa casa destacada. Alinhe {length} de uma mesma cor para vencer a rodada.",
+    "theirCard": "Carta de {name}: {card}",
+    "yourCard": "Sua carta: {card}",
+    "players": "Jogadores",
+    "you": " (você)",
+    "standing": "Rodadas: {wins}/{needed} · Cartas: {cards}",
+    "neutral": "As cartas {color} são neutras e nunca contam para as linhas.",
+    "rounds": "Rodadas"
+  },
+  "presence": {
+    "online": "Conectado",
+    "offline": "Sem conexão",
+    "watching": "Espectadores: {count}",
+    "here": "Nesta página",
+    "inVoice": "Nesta página, no chat de voz"
+  },
+  "voice": {
+    "label": "Chat de voz",
+    "start": "Iniciar chat de voz",
+    "end": "Sair do chat de voz",
+    "mute": "Silenciar microfone",
+    "unmute": "Ativar microfone",
+    "connecting": "Conectando…",
+    "micError": "O microfone não está disponível."
+  },
+  "round": {
+    "tie": "Rodada {round}: bloqueada com empate, ninguém pontuou.",
+    "line": "Rodada {round}: {name} completou uma linha.",
+    "blocked": "Rodada {round}: bloqueada. {name} venceu pelas linhas curtas ({lines}, valendo {points}).",
+    "kept": "{name} fica com {card}."
+  },
+  "card": "{color} {rank}",
+  "colors": {
+    "0": "Brasa",
+    "1": "Ouro",
+    "2": "Anil",
+    "3": "Violeta"
+  },
+  "errors": {
+    "UNAVAILABLE": "Não foi possível acessar o Overpip. Tentando de novo…",
+    "PASSKEYS_UNSUPPORTED": "Este navegador não suporta chaves de acesso.",
+    "PASSKEY_CANCELLED": "O pedido de chave de acesso foi cancelado.",
+    "PASSKEY_INVALID": "Não foi possível verificar a chave de acesso.",
+    "PASSKEY_UNKNOWN": "Chave de acesso não reconhecida.",
+    "CEREMONY_EXPIRED": "O pedido de chave de acesso expirou. Comece de novo.",
+    "ALREADY_REGISTERED": "Esta conta já tem uma chave de acesso.",
+    "INVALID_NAME": "Escolha um apelido de 1 a {max} caracteres.",
+    "INVALID_CAPACITY": "Escolha dois, três ou quatro jogadores.",
+    "NOT_FOUND": "Partida não encontrada.",
+    "STARTED": "Esta partida já começou.",
+    "NOT_YOUR_TURN": "Não é sua vez.",
+    "NO_CARD": "Você não tem carta para jogar.",
+    "FINISHED": "A partida terminou.",
+    "SQUARE": "Sua carta não pode ir aí."
+  }
+}

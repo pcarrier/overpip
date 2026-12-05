@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "code": "Code (0BSD)",
+    "main": "Main navigation",
+    "local": "Local",
+    "online": "Online",
+    "account": "Account",
+    "language": "Language",
+    "howToPlay": "How to play",
+    "dismiss": "Dismiss"
+  },
+  "home": {
+    "title": "Line up your color.",
+    "pitch": "A card game for two to four players. Build a line of cards in your color and win two rounds to take the game.",
+    "localTitle": "Play locally",
+    "localText": "Share one screen and pass the device between turns. Your game stays on this device.",
+    "continue": "Continue local game",
+    "setUp": "Set up a local game",
+    "onlineTitle": "Play online",
+    "onlineText": "Play on separate devices. Share a game link with friends or join an open table.",
+    "openLobby": "Open online lobby"
+  },
+  "game": {
+    "back": "Back to online lobby",
+    "unavailable": "Game unavailable.",
+    "loading": "Loading game…",
+    "title": "{count}-player game",
+    "seats": "{filled} of {capacity} seats filled · {names}",
+    "waiting": "Waiting for more players. Share this page to invite someone.",
+    "join": "Join game"
+  },
+  "lobby": {
+    "title": "Play online",
+    "text": "Start a game to invite friends, or join an open table.",
+    "yours": "Your games",
+    "loadingYours": "Loading your games…",
+    "noneYours": "You have no ongoing online games.",
+    "resume": "Resume",
+    "playerCount": "Player count",
+    "players": " players",
+    "quick": "Find a game",
+    "create": "Create online game",
+    "public": "Public games",
+    "noOthers": "No other games on this page.",
+    "watch": "Watch",
+    "view": "View",
+    "more": "More games",
+    "history": "Game history",
+    "noHistory": "Finished games will appear here. Open one to replay every move.",
+    "finished": "Finished",
+    "won": "{name} won",
+    "replay": "Replay",
+    "older": "Older games"
+  },
+  "account": {
+    "nickname": "Nickname",
+    "save": "Save nickname",
+    "passkeyText": "Keep your games and sign in on another device with a passkey.",
+    "createPasskey": "Create passkey",
+    "signIn": "Sign in",
+    "signOut": "Sign out"
+  },
+  "rules": {
+    "title": "How to play",
+    "placeTitle": "Place a card",
+    "place": "Each deck holds two of every value from 1 to 9 per color. On your turn, reveal the top card of your deck. The first card of a round goes in the center. Later cards must touch a card by an edge or corner, and the layout must fit within 6×6.",
+    "tryCover": "Try placing a 7 over a 3",
+    "coverTitle": "Cover a lower card",
+    "cover": "You can also play on a card of strictly lower value, whatever its color. A 7 can cover a 3.",
+    "winTitle": "Win rounds",
+    "win": "Line up four cards of one color (five with two players) horizontally, vertically, or diagonally to win the round. The winner sets aside the highest card of that line for the rest of the game. Everything else returns to its owner’s deck, and the winner starts the next round. Win two rounds to win the game.",
+    "colorsTitle": "Colors and blocking",
+    "colors": "With two players, each plays two colors. With three, each plays one color plus six neutral Violet cards that never count; played neutral cards are shared out again equally between rounds. If the next player cannot place their card, the round ends: most lines of three (four with two players) wins, and ties go to the lowest total."
+  },
+  "local": {
+    "confirmAbandon": "Abandon this game?",
+    "newGame": "New game",
+    "abandon": "Abandon game",
+    "setupTitle": "Set up a local game",
+    "setupText": "Take turns on one screen. Pass the device to whoever is named next.",
+    "start": "Start game",
+    "player": "Player {n}"
+  },
+  "board": {
+    "label": "Game board",
+    "empty": "empty",
+    "wins": "{name} wins the game",
+    "yourTurn": "Round {round} · Your turn",
+    "toPlay": "Round {round} · {name} to play",
+    "previous": "Previous",
+    "next": "Next",
+    "replayStatus": "Round {round} · move {step} / {total}",
+    "replayMove": "Replay move",
+    "hint": "Play your revealed card on a highlighted square. Line up {length} of one color to win the round.",
+    "theirCard": "{name}’s card: {card}",
+    "yourCard": "Your card: {card}",
+    "players": "Players",
+    "you": " (you)",
+    "standing": "Rounds: {wins}/{needed} · Cards: {cards}",
+    "neutral": "{color} cards are neutral and never count for lines.",
+    "rounds": "Rounds"
+  },
+  "presence": {
+    "online": "Connected",
+    "offline": "Disconnected",
+    "watching": "Watching: {count}",
+    "here": "On this page",
+    "inVoice": "On this page, in voice chat"
+  },
+  "voice": {
+    "label": "Voice chat",
+    "start": "Start voice chat",
+    "end": "End voice chat",
+    "mute": "Mute microphone",
+    "unmute": "Unmute microphone",
+    "connecting": "Connecting…",
+    "micError": "The microphone is unavailable."
+  },
+  "round": {
+    "tie": "Round {round}: blocked with a tie, so nobody scored.",
+    "line": "Round {round}: {name} completed a line.",
+    "blocked": "Round {round}: blocked. {name} won on short lines ({lines}, worth {points}).",
+    "kept": "{name} keeps {card}."
+  },
+  "card": "{color} {rank}",
+  "colors": {
+    "0": "Ember",
+    "1": "Gold",
+    "2": "Azure",
+    "3": "Violet"
+  },
+  "errors": {
+    "UNAVAILABLE": "Overpip is unreachable. Retrying…",
+    "PASSKEYS_UNSUPPORTED": "This browser does not support passkeys.",
+    "PASSKEY_CANCELLED": "The passkey request was cancelled.",
+    "PASSKEY_INVALID": "The passkey could not be verified.",
+    "PASSKEY_UNKNOWN": "Passkey not recognized.",
+    "CEREMONY_EXPIRED": "Passkey request expired. Start again.",
+    "ALREADY_REGISTERED": "This account already has a passkey.",
+    "INVALID_NAME": "Choose a nickname of 1–{max} characters.",
+    "INVALID_CAPACITY": "Choose two, three, or four players.",
+    "NOT_FOUND": "Game not found.",
+    "STARTED": "This game has already started.",
+    "NOT_YOUR_TURN": "It is not your turn.",
+    "NO_CARD": "You have no card to play.",
+    "FINISHED": "The game is over.",
+    "SQUARE": "Your card cannot go there."
+  }
+}

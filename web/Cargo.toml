@@ -1,0 +1,25 @@
+[package]
+name = "overpip-web"
+description = "Overpip's browser app, compiled to WebAssembly with Trunk."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+overpip-core = { workspace = true, features = ["serde"] }
+console_error_panic_hook = "0.1"
+js-sys = "0.3"
+leptos = { version = "0.8", features = ["csr"] }
+serde.workspace = true
+serde_json.workspace = true
+# Pinned to the wasm-bindgen CLI the Nix shell provides for Trunk.
+wasm-bindgen = "=0.2.130"
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3", features = [
+  "AbortController", "AbortSignal", "Document", "Element", "Headers", "History", "HtmlAudioElement",
+  "HtmlElement", "HtmlMediaElement", "Location", "MediaDevices", "MediaStream", "MediaStreamConstraints",
+  "MediaStreamTrack", "Navigator", "ReadableStream", "ReadableStreamDefaultReader", "Request",
+  "RequestCache", "RequestInit", "Response", "RtcConfiguration", "RtcIceCandidate", "RtcIceCandidateInit",
+  "RtcPeerConnection", "RtcPeerConnectionIceEvent", "RtcPeerConnectionState", "RtcRtpSender",
+  "RtcSessionDescription", "RtcSessionDescriptionInit", "RtcTrackEvent", "Storage", "StorageEvent", "Window",
+] }

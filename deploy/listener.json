@@ -1,0 +1,16 @@
+{
+  "name": "overpip-https",
+  "hostname": "overpip.cc.me",
+  "port": 443,
+  "protocol": "HTTPS",
+  "tls": {
+    "mode": "Terminate",
+    "certificateRefs": [{ "name": "overpip-tls" }]
+  },
+  "allowedRoutes": {
+    "namespaces": {
+      "from": "Selector",
+      "selector": { "matchLabels": { "xmit.dev/public-routes": "true" } }
+    }
+  }
+}

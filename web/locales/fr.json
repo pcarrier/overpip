@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "code": "Code (0BSD)",
+    "main": "Navigation principale",
+    "local": "Local",
+    "online": "En ligne",
+    "account": "Compte",
+    "language": "Langue",
+    "howToPlay": "Comment jouer",
+    "dismiss": "Fermer"
+  },
+  "home": {
+    "title": "Alignez votre couleur.",
+    "pitch": "Un jeu de cartes pour deux à quatre joueur·euse·s. Formez une ligne de cartes de votre couleur et gagnez deux manches pour remporter la partie.",
+    "localTitle": "Jouer en local",
+    "localText": "Partagez un écran et passez l’appareil à chaque tour. La partie reste sur cet appareil.",
+    "continue": "Reprendre la partie locale",
+    "setUp": "Préparer une partie locale",
+    "onlineTitle": "Jouer en ligne",
+    "onlineText": "Jouez sur des appareils séparés. Partagez un lien avec vos ami·e·s ou rejoignez une table ouverte.",
+    "openLobby": "Ouvrir le salon en ligne"
+  },
+  "game": {
+    "back": "Retour au salon en ligne",
+    "unavailable": "Partie indisponible.",
+    "loading": "Chargement de la partie…",
+    "title": "Partie à {count} joueur·euse·s",
+    "seats": "{filled} places sur {capacity} occupées · {names}",
+    "waiting": "En attente d’autres joueur·euse·s. Partagez cette page pour inviter quelqu’un.",
+    "join": "Rejoindre la partie"
+  },
+  "lobby": {
+    "title": "Jouer en ligne",
+    "text": "Lancez une partie pour inviter vos ami·e·s, ou rejoignez une table ouverte.",
+    "yours": "Vos parties",
+    "loadingYours": "Chargement de vos parties…",
+    "noneYours": "Vous n’avez aucune partie en ligne en cours.",
+    "resume": "Reprendre",
+    "playerCount": "Nombre de joueur·euse·s",
+    "players": " joueur·euse·s",
+    "quick": "Trouver une partie",
+    "create": "Créer une partie en ligne",
+    "public": "Parties publiques",
+    "noOthers": "Aucune autre partie sur cette page.",
+    "watch": "Regarder",
+    "view": "Voir",
+    "more": "Plus de parties",
+    "history": "Historique",
+    "noHistory": "Les parties terminées apparaîtront ici. Ouvrez-en une pour revoir chaque coup.",
+    "finished": "Terminée",
+    "won": "Victoire de {name}",
+    "replay": "Revoir",
+    "older": "Parties plus anciennes"
+  },
+  "account": {
+    "nickname": "Pseudo",
+    "save": "Enregistrer le pseudo",
+    "passkeyText": "Gardez vos parties et connectez-vous sur un autre appareil avec une clé d’accès.",
+    "createPasskey": "Créer une clé d’accès",
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter"
+  },
+  "rules": {
+    "title": "Comment jouer",
+    "placeTitle": "Poser une carte",
+    "place": "Chaque paquet contient deux exemplaires de chaque valeur de 1 à 9 par couleur. À votre tour, retournez la carte du dessus de votre paquet. La première carte d’une manche va au centre. Les suivantes doivent toucher une carte par un bord ou un coin, et l’ensemble doit tenir dans un carré de 6×6.",
+    "tryCover": "Essayez de poser un 7 sur un 3",
+    "coverTitle": "Recouvrir une carte plus faible",
+    "cover": "Vous pouvez aussi jouer sur une carte de valeur strictement inférieure, quelle que soit sa couleur. Un 7 peut recouvrir un 3.",
+    "winTitle": "Gagner des manches",
+    "win": "Alignez quatre cartes d’une même couleur (cinq à deux joueur·euse·s) horizontalement, verticalement ou en diagonale pour gagner la manche. La personne gagnante met de côté la carte la plus forte de cette ligne pour le reste de la partie. Tout le reste retourne dans le paquet de ses propriétaires, et la personne gagnante commence la manche suivante. Gagnez deux manches pour remporter la partie.",
+    "colorsTitle": "Couleurs et blocage",
+    "colors": "À deux, chaque personne joue deux couleurs. À trois, chacune joue une couleur plus six cartes Violet neutres qui ne comptent jamais ; les cartes neutres jouées sont redistribuées à parts égales entre les manches. Si la personne suivante ne peut pas poser sa carte, la manche s’arrête : le plus de lignes de trois (quatre à deux) l’emporte, et en cas d’égalité, le plus petit total gagne."
+  },
+  "local": {
+    "confirmAbandon": "Abandonner cette partie ?",
+    "newGame": "Nouvelle partie",
+    "abandon": "Abandonner la partie",
+    "setupTitle": "Préparer une partie locale",
+    "setupText": "Jouez à tour de rôle sur un seul écran. Passez l’appareil à la personne nommée ensuite.",
+    "start": "Commencer",
+    "player": "Joueur·euse {n}"
+  },
+  "board": {
+    "label": "Plateau",
+    "empty": "vide",
+    "wins": "Victoire de {name}",
+    "yourTurn": "Manche {round} · À vous de jouer",
+    "toPlay": "Manche {round} · Au tour de {name}",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "replayStatus": "Manche {round} · coup {step} / {total}",
+    "replayMove": "Coup affiché",
+    "hint": "Posez votre carte retournée sur une case en surbrillance. Alignez-en {length} d’une même couleur pour gagner la manche.",
+    "theirCard": "Carte de {name} : {card}",
+    "yourCard": "Votre carte : {card}",
+    "players": "Joueur·euse·s",
+    "you": " (vous)",
+    "standing": "Manches : {wins}/{needed} · Cartes : {cards}",
+    "neutral": "Les cartes {color} sont neutres et ne comptent jamais pour les lignes.",
+    "rounds": "Manches"
+  },
+  "presence": {
+    "online": "En ligne",
+    "offline": "Hors ligne",
+    "watching": "Spectateur·ice·s : {count}",
+    "here": "Sur cette page",
+    "inVoice": "Sur cette page, en chat vocal"
+  },
+  "voice": {
+    "label": "Chat vocal",
+    "start": "Lancer le chat vocal",
+    "end": "Quitter le chat vocal",
+    "mute": "Couper le micro",
+    "unmute": "Réactiver le micro",
+    "connecting": "Connexion…",
+    "micError": "Le micro est indisponible."
+  },
+  "round": {
+    "tie": "Manche {round} : bloquée sur une égalité, personne ne marque.",
+    "line": "Manche {round} : {name} complète une ligne.",
+    "blocked": "Manche {round} : bloquée. {name} l’emporte aux lignes courtes ({lines}, pour {points}).",
+    "kept": "{name} garde {card}."
+  },
+  "card": "{color} {rank}",
+  "colors": {
+    "0": "Braise",
+    "1": "Or",
+    "2": "Azur",
+    "3": "Violet"
+  },
+  "errors": {
+    "UNAVAILABLE": "Overpip est injoignable. Nouvelle tentative…",
+    "PASSKEYS_UNSUPPORTED": "Ce navigateur ne prend pas en charge les clés d’accès.",
+    "PASSKEY_CANCELLED": "La demande de clé d’accès a été annulée.",
+    "PASSKEY_INVALID": "La clé d’accès n’a pas pu être vérifiée.",
+    "PASSKEY_UNKNOWN": "Clé d’accès inconnue.",
+    "CEREMONY_EXPIRED": "La demande de clé d’accès a expiré. Recommencez.",
+    "ALREADY_REGISTERED": "Ce compte a déjà une clé d’accès.",
+    "INVALID_NAME": "Choisissez un pseudo de 1 à {max} caractères.",
+    "INVALID_CAPACITY": "Choisissez deux, trois ou quatre joueur·euse·s.",
+    "NOT_FOUND": "Partie introuvable.",
+    "STARTED": "Cette partie a déjà commencé.",
+    "NOT_YOUR_TURN": "Ce n’est pas votre tour.",
+    "NO_CARD": "Vous n’avez pas de carte à jouer.",
+    "FINISHED": "La partie est terminée.",
+    "SQUARE": "Votre carte ne peut pas aller là."
+  }
+}

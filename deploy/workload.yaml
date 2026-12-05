@@ -1,0 +1,136 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: flower
+  namespace: overpip
+spec:
+  clusterIP: None
+  publishNotReadyAddresses: true
+  selector:
+    app: overpip-ha
+  ports:
+    - name: raft
+      port: 9198
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: flower
+  namespace: overpip
+spec:
+  serviceName: flower
+  replicas: 3
+  podManagementPolicy: Parallel
+  minReadySeconds: 5
+  selector:
+    matchLabels:
+      app: overpip-ha
+  template:
+    metadata:
+      labels:
+        app: overpip-ha
+    spec:
+      automountServiceAccountToken: false
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+              - matchExpressions:
+                  - key: kubernetes.io/hostname
+                    operator: In
+                    values: [i0, i1, i2]
+        podAntiAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            - labelSelector:
+                matchLabels:
+                  app: overpip-ha
+              topologyKey: kubernetes.io/hostname
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      initContainers:
+        - name: stage-web
+          image: OVERPIP_IMAGE
+          imagePullPolicy: Never
+          command: [stage-overpip-web, stage, /share/overpip/dist, /data/web]
+          volumeMounts:
+            - name: data
+              mountPath: /data
+      containers:
+        - name: flower
+          image: OVERPIP_IMAGE
+          imagePullPolicy: Never
+          command:
+            - sh
+            - -ec
+            - |
+              ordinal=${HOSTNAME##*-}
+              exec cargo-flower flower serve --dir /data --id "$((ordinal + 1))" \
+                --http 127.0.0.1:8188 --raft 0.0.0.0:9198
+          envFrom:
+            - secretRef:
+                name: flower-admin
+          ports:
+            - name: raft
+              containerPort: 9198
+          startupProbe:
+            exec:
+              command: [wget, -q, -T, "1", -O, /dev/null, "http://127.0.0.1:8188/health/live"]
+            periodSeconds: 2
+            failureThreshold: 60
+          readinessProbe:
+            exec:
+              command: [wget, -q, -T, "1", -O, /dev/null, "http://127.0.0.1:8188/health/ready"]
+            periodSeconds: 2
+            failureThreshold: 2
+          volumeMounts:
+            - name: data
+              mountPath: /data
+        - name: gateway
+          image: OVERPIP_IMAGE
+          imagePullPolicy: Never
+          env:
+            - name: OVERPIP_DIST
+              value: /web
+            - name: TURN_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: turn
+                  key: TURN_SECRET
+                  optional: true
+          volumeMounts:
+            - name: data
+              mountPath: /web
+              subPath: web
+              readOnly: true
+          ports:
+            - name: http
+              containerPort: 4280
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        storageClassName: local-path
+        accessModes: [ReadWriteOnce]
+        resources:
+          requests:
+            storage: 5Gi
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: overpip
+  namespace: overpip
+spec:
+  minAvailable: 2
+  selector:
+    matchLabels:
+      app: overpip-ha

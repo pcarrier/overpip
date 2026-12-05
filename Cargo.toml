@@ -1,0 +1,22 @@
+[workspace]
+resolver = "3"
+members = ["core", "app", "web", "gateway"]
+
+[workspace.package]
+license = "0BSD"
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+flower-sdk = { git = "https://github.com/ipsomachina/flower", rev = "5d36f1dde0d599d875c77dbecb558f7f3f9554a7" }
+overpip-core = { path = "core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1

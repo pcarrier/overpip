@@ -1,0 +1,13 @@
+[package]
+name = "overpip-app"
+description = "Overpip's Flower module: accounts, sessions, passkeys and games."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+flower-sdk.workspace = true
+overpip-core = { workspace = true, features = ["flower"] }

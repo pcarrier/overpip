@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "code": "Fontkodo (0BSD)",
+    "main": "Ĉefa navigado",
+    "local": "Loke",
+    "online": "Rete",
+    "account": "Konto",
+    "language": "Lingvo",
+    "howToPlay": "Kiel ludi",
+    "dismiss": "Fermi"
+  },
+  "home": {
+    "title": "Vicigu vian koloron.",
+    "pitch": "Kartludo por du ĝis kvar ludantoj. Faru vicon de kartoj en via koloro kaj gajnu du raŭndojn por venki en la ludo.",
+    "localTitle": "Ludi loke",
+    "localText": "Kunhavu unu ekranon kaj transdonu la aparaton ĉe ĉiu vico. La ludo restas en ĉi tiu aparato.",
+    "continue": "Daŭrigi lokan ludon",
+    "setUp": "Prepari lokan ludon",
+    "onlineTitle": "Ludi rete",
+    "onlineText": "Ludu per apartaj aparatoj. Kunhavigu ligilon kun amikoj aŭ aliĝu al malfermita tablo.",
+    "openLobby": "Malfermi la retan halon"
+  },
+  "game": {
+    "back": "Reen al la reta halo",
+    "unavailable": "La ludo ne disponeblas.",
+    "loading": "Ŝargante la ludon…",
+    "title": "Ludo por {count} ludantoj",
+    "seats": "{filled} el {capacity} lokoj okupitaj · {names}",
+    "waiting": "Atendante pliajn ludantojn. Kunhavigu ĉi tiun paĝon por inviti iun.",
+    "join": "Aliĝi al la ludo"
+  },
+  "lobby": {
+    "title": "Ludi rete",
+    "text": "Komencu ludon por inviti amikojn, aŭ aliĝu al malfermita tablo.",
+    "yours": "Viaj ludoj",
+    "loadingYours": "Ŝargante viajn ludojn…",
+    "noneYours": "Vi ne havas daŭrantajn retajn ludojn.",
+    "resume": "Daŭrigi",
+    "playerCount": "Nombro de ludantoj",
+    "players": " ludantoj",
+    "quick": "Trovi ludon",
+    "create": "Krei retan ludon",
+    "public": "Publikaj ludoj",
+    "noOthers": "Neniu alia ludo en ĉi tiu paĝo.",
+    "watch": "Spekti",
+    "view": "Vidi",
+    "more": "Pliaj ludoj",
+    "history": "Historio",
+    "noHistory": "Finitaj ludoj aperos ĉi tie. Malfermu unu por revidi ĉiun movon.",
+    "finished": "Finita",
+    "won": "{name} venkis",
+    "replay": "Revidi",
+    "older": "Pli malnovaj ludoj"
+  },
+  "account": {
+    "nickname": "Kromnomo",
+    "save": "Konservi kromnomon",
+    "passkeyText": "Gardu viajn ludojn kaj ensalutu per alia aparato per ŝlosilo.",
+    "createPasskey": "Krei ŝlosilon",
+    "signIn": "Ensaluti",
+    "signOut": "Elsaluti"
+  },
+  "rules": {
+    "title": "Kiel ludi",
+    "placeTitle": "Meti karton",
+    "place": "Ĉiu stako enhavas du kartojn de ĉiu valoro de 1 ĝis 9 por ĉiu koloro. Je via vico, malkovru la supran karton de via stako. La unua karto de raŭndo iras en la centron. Postaj kartoj devas tuŝi karton per rando aŭ angulo, kaj la aranĝo devas konveni en 6×6.",
+    "tryCover": "Provu meti 7 sur 3",
+    "coverTitle": "Kovri pli malaltan karton",
+    "cover": "Vi ankaŭ povas ludi sur karton de strikte pli malalta valoro, kiu ajn ĝia koloro. 7 povas kovri 3.",
+    "winTitle": "Gajni raŭndojn",
+    "win": "Vicigu kvar kartojn de unu koloro (kvin kun du ludantoj) horizontale, vertikale aŭ diagonale por gajni la raŭndon. La venkinto flankenmetas la plej altan karton de tiu vico por la resto de la ludo. Ĉio alia revenas al la stako de sia posedanto, kaj la venkinto komencas la sekvan raŭndon. Gajnu du raŭndojn por venki en la ludo.",
+    "colorsTitle": "Koloroj kaj blokado",
+    "colors": "Kun du ludantoj, ĉiu ludas du kolorojn. Kun tri, ĉiu ludas unu koloron plus ses neŭtralajn Viol-kartojn, kiuj neniam kalkuliĝas; luditaj neŭtralaj kartoj estas egale redividataj inter raŭndoj. Se la sekva ludanto ne povas meti sian karton, la raŭndo finiĝas: plej multe da vicoj de tri (kvar kun du ludantoj) venkas, kaj ĉe egaleco, la plej malalta sumo."
+  },
+  "local": {
+    "confirmAbandon": "Ĉu forlasi ĉi tiun ludon?",
+    "newGame": "Nova ludo",
+    "abandon": "Forlasi la ludon",
+    "setupTitle": "Prepari lokan ludon",
+    "setupText": "Ludu laŭvice per unu ekrano. Transdonu la aparaton al la poste nomita persono.",
+    "start": "Komenci",
+    "player": "Ludanto {n}"
+  },
+  "board": {
+    "label": "Ludtabulo",
+    "empty": "malplena",
+    "wins": "{name} venkas en la ludo",
+    "yourTurn": "Raŭndo {round} · Via vico",
+    "toPlay": "Raŭndo {round} · Vico de {name}",
+    "previous": "Antaŭa",
+    "next": "Sekva",
+    "replayStatus": "Raŭndo {round} · movo {step} / {total}",
+    "replayMove": "Montrata movo",
+    "hint": "Ludu vian malkovritan karton sur emfazita kampo. Vicigu {length} de unu koloro por gajni la raŭndon.",
+    "theirCard": "Karto de {name}: {card}",
+    "yourCard": "Via karto: {card}",
+    "players": "Ludantoj",
+    "you": " (vi)",
+    "standing": "Raŭndoj: {wins}/{needed} · Kartoj: {cards}",
+    "neutral": "{color}-kartoj estas neŭtralaj kaj neniam kalkuliĝas por vicoj.",
+    "rounds": "Raŭndoj"
+  },
+  "presence": {
+    "online": "Konektite",
+    "offline": "Malkonektite",
+    "watching": "Spektantoj: {count}",
+    "here": "En ĉi tiu paĝo",
+    "inVoice": "En ĉi tiu paĝo, en voĉa babilo"
+  },
+  "voice": {
+    "label": "Voĉa babilo",
+    "start": "Komenci voĉan babilon",
+    "end": "Forlasi voĉan babilon",
+    "mute": "Silentigi mikrofonon",
+    "unmute": "Malsilentigi mikrofonon",
+    "connecting": "Konektante…",
+    "micError": "La mikrofono ne disponeblas."
+  },
+  "round": {
+    "tie": "Raŭndo {round}: blokita kun egaleco, neniu poentas.",
+    "line": "Raŭndo {round}: {name} kompletigis vicon.",
+    "blocked": "Raŭndo {round}: blokita. {name} venkis per mallongaj vicoj ({lines}, valoro {points}).",
+    "kept": "{name} gardas {card}."
+  },
+  "card": "{color} {rank}",
+  "colors": {
+    "0": "Ardo",
+    "1": "Oro",
+    "2": "Lazuro",
+    "3": "Violo"
+  },
+  "errors": {
+    "UNAVAILABLE": "Overpip ne estas atingebla. Reprovante…",
+    "PASSKEYS_UNSUPPORTED": "Ĉi tiu retumilo ne subtenas ŝlosilojn.",
+    "PASSKEY_CANCELLED": "La peto pri ŝlosilo estis nuligita.",
+    "PASSKEY_INVALID": "Ne eblis kontroli la ŝlosilon.",
+    "PASSKEY_UNKNOWN": "Nekonata ŝlosilo.",
+    "CEREMONY_EXPIRED": "La peto pri ŝlosilo eksvalidiĝis. Rekomencu.",
+    "ALREADY_REGISTERED": "Ĉi tiu konto jam havas ŝlosilon.",
+    "INVALID_NAME": "Elektu kromnomon de 1 ĝis {max} signoj.",
+    "INVALID_CAPACITY": "Elektu du, tri aŭ kvar ludantojn.",
+    "NOT_FOUND": "Ludo ne trovita.",
+    "STARTED": "Ĉi tiu ludo jam komenciĝis.",
+    "NOT_YOUR_TURN": "Ne estas via vico.",
+    "NO_CARD": "Vi ne havas karton por ludi.",
+    "FINISHED": "La ludo finiĝis.",
+    "SQUARE": "Via karto ne povas iri tien."
+  }
+}
