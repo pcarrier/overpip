@@ -193,7 +193,7 @@ pub fn Board(
                 <Show when=move || status.get() == Status::Finished>
                     <div class="replay">
                         <button class="quiet" disabled=move || step() == 0 on:click=move |_| replay.set(Some(step() - 1))>
-                            {move || t("board.previous")}
+                            <crate::Icon name="backward-step" />{move || t("board.previous")}
                         </button>
                         <label>
                             {move || tf("board.replayStatus", &[("round", &(shown_round() + 1)), ("step", &step()), ("total", &total())]) + " "}
@@ -207,7 +207,7 @@ pub fn Board(
                             />
                         </label>
                         <button class="quiet" disabled=live on:click=move |_| replay.set(Some(step() + 1))>
-                            {move || t("board.next")}
+                            <crate::Icon name="forward-step" />{move || t("board.next")}
                         </button>
                     </div>
                 </Show>

@@ -111,9 +111,11 @@ pub fn Lobby() -> impl IntoView {
                     </div>
                     <div class="offer-actions">
                         <button class="primary" disabled=move || session.account.with(Option::is_none) || session.busy.get() on:click=quick>
+                            <crate::Icon name="magnifying-glass" />
                             {move || t("lobby.quick")}
                         </button>
                         <button class="quiet" disabled=move || session.account.with(Option::is_none) || session.busy.get() on:click=offer>
+                            <crate::Icon name="user-plus" />
                             {move || t("lobby.create")}
                         </button>
                     </div>
@@ -151,7 +153,7 @@ pub fn Lobby() -> impl IntoView {
                             view! {
                                 <li>
                                     <div><strong>{outcome}</strong><small>{names(&entry)}</small></div>
-                                    <PageLink page=Page::Game(entry.id.clone()) class="quiet">{move || t("lobby.replay")}</PageLink>
+                                    <PageLink page=Page::Game(entry.id.clone()) class="quiet"><crate::Icon name="rotate" />{move || t("lobby.replay")}</PageLink>
                                 </li>
                             }
                         }).collect_view()}
@@ -174,7 +176,10 @@ fn ActiveGame(entry: Summary, action: &'static str) -> impl IntoView {
                 <strong>{move || tf("game.title", &[("count", &entry.capacity)])}</strong>
                 <small>{format!("{} · {}/{}", names(&entry), entry.players.len(), entry.capacity)}</small>
             </div>
-            <PageLink page=Page::Game(entry.id) class="quiet">{move || t(action)}</PageLink>
+            <PageLink page=Page::Game(entry.id) class="quiet">
+                <crate::Icon name=if action == "lobby.resume" { "play" } else { "eye" } />
+                {move || t(action)}
+            </PageLink>
         </li>
     }
 }

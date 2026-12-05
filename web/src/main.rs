@@ -109,8 +109,8 @@ fn App() -> impl IntoView {
                     "Overpip"
                 </PageLink>
                 <nav aria-label=move || t("nav.main")>
-                    <PageLink page=Page::Local>{move || t("nav.local")}</PageLink>
-                    <PageLink page=Page::Online>{move || t("nav.online")}</PageLink>
+                    <PageLink page=Page::Local>{move || t("home.localTitle")}</PageLink>
+                    <PageLink page=Page::Online>{move || t("home.onlineTitle")}</PageLink>
                     <Show when=move || online.get()>
                         <button class="quiet" disabled=move || session.account.with(Option::is_none) on:click=toggle_panel>
                             {account_label}
@@ -136,12 +136,31 @@ fn App() -> impl IntoView {
                 Page::Home => view! { <Home /> }.into_any(),
             }}
             <footer class="site-footer">
+                <a id="install" href="#install">
+                    <Icon name="download" />
+                    {move || t("nav.install")}
+                </a>
                 <Show when=move || session.page.get() != Page::Rules>
-                    <PageLink page=Page::Rules>{move || t("nav.howToPlay")}</PageLink>
+                    <PageLink page=Page::Rules>
+                        <Icon name="book-open" />
+                        {move || t("nav.howToPlay")}
+                    </PageLink>
                 </Show>
-                <a href="https://github.com/pcarrier/overpip">{move || t("nav.code")}</a>
+                <a href="https://github.com/pcarrier/overpip">
+                    <Icon name="github" />
+                    {move || t("nav.code")}
+                </a>
             </footer>
         </main>
+    }
+}
+
+#[component]
+fn Icon(name: &'static str) -> impl IntoView {
+    view! {
+        <svg class="action-icon" aria-hidden="true" focusable="false">
+            <use_ href=format!("/assets/action-icons.svg#{name}")/>
+        </svg>
     }
 }
 
@@ -151,10 +170,8 @@ fn Home() -> impl IntoView {
         .map(|(color, rank)| view! { <Face card=Card { color, rank } /> });
     view! {
         <section class="intro">
-            <div>
-                <h1>{move || t("home.title")}</h1>
-                <p>{move || t("home.pitch")}</p>
-            </div>
+            <h1>{move || t("home.title")}</h1>
+            <p>{move || t("home.pitch")}</p>
             <div class="intro-cards" aria-hidden="true">{cards.into_iter().collect_view()}</div>
         </section>
         <div class="play-modes">
@@ -162,13 +179,16 @@ fn Home() -> impl IntoView {
                 <h2>{move || t("home.localTitle")}</h2>
                 <p>{move || t("home.localText")}</p>
                 <PageLink page=Page::Local class="primary">
+                    <Icon name="house" />
                     {move || t(if local::has_saved_game() { "home.continue" } else { "home.setUp" })}
                 </PageLink>
             </section>
             <section class="panel play-mode online-mode">
                 <h2>{move || t("home.onlineTitle")}</h2>
                 <p>{move || t("home.onlineText")}</p>
-                <PageLink page=Page::Online class="primary">{move || t("home.openLobby")}</PageLink>
+                <PageLink page=Page::Online class="primary">
+                    <Icon name="users" />{move || t("home.openLobby")}
+                </PageLink>
             </section>
         </div>
     }
@@ -266,6 +286,7 @@ fn Waiting(
                 fallback=|| view! { <p role="status">{move || t("game.waiting")}</p> }
             >
                 <button class="primary" disabled=move || session.busy.get() || session.account.with(Option::is_none) on:click=join.clone()>
+                    <Icon name="right-to-bracket" />
                     {move || t("game.join")}
                 </button>
             </Show>

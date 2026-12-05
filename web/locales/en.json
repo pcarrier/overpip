@@ -1,5 +1,6 @@
 {
   "nav": {
+    "install": "Install",
     "code": "Code (0BSD)",
     "main": "Main navigation",
     "local": "Local",
@@ -18,7 +19,7 @@
     "setUp": "Set up a local game",
     "onlineTitle": "Play online",
     "onlineText": "Play on separate devices. Share a game link with friends or join an open table.",
-    "openLobby": "Open online lobby"
+    "openLobby": "Open the lobby"
   },
   "game": {
     "back": "Back to online lobby",

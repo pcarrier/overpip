@@ -1,5 +1,6 @@
 {
   "nav": {
+    "install": "Instali",
     "code": "Fontkodo (0BSD)",
     "main": "Ĉefa navigado",
     "local": "Loke",
@@ -18,7 +19,7 @@
     "setUp": "Prepari lokan ludon",
     "onlineTitle": "Ludi rete",
     "onlineText": "Ludu per apartaj aparatoj. Kunhavigu ligilon kun amikoj aŭ aliĝu al malfermita tablo.",
-    "openLobby": "Malfermi la retan halon"
+    "openLobby": "Malfermi la halon"
   },
   "game": {
     "back": "Reen al la reta halo",

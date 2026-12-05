@@ -23,6 +23,7 @@ let
       ../web/index.html
       ../web/locales
       ../web/assets
+      ../web/pwa
       ../web/src
       ../web/style.css
     ];

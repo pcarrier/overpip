@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Overpip",
+  "short_name": "Overpip",
+  "description": "Play Overpip online or share a screen for a local game.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#191d1b",
+  "theme_color": "#191d1b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -199,7 +199,7 @@ pub fn PresenceBar(
                     when=in_call
                     fallback=move || view! {
                         <button class="quiet" disabled=move || !voice.ready() on:click=move |_| voice.start()>
-                            {move || t("voice.start")}
+                            <crate::Icon name="phone" />{move || t("voice.start")}
                         </button>
                     }
                 >
@@ -209,9 +209,10 @@ pub fn PresenceBar(
                         class:muted=move || voice.muted.get()
                         on:click=move |_| voice.toggle_mic()
                     >
+                        {move || view! { <crate::Icon name=if voice.muted.get() { "microphone-slash" } else { "microphone" } /> }}
                         {mute_label}
                     </button>
-                    <button class="quiet hangup" on:click=move |_| voice.stop()>{move || t("voice.end")}</button>
+                    <button class="quiet hangup" on:click=move |_| voice.stop()><crate::Icon name="phone-slash" />{move || t("voice.end")}</button>
                 </Show>
                 <Show when=move || room.voice_peers.with(|peers| voice.connecting(peers))>
                     <small role="status">{move || t("voice.connecting")}</small>

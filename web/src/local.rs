@@ -145,11 +145,11 @@ pub fn LocalPage() -> impl IntoView {
                 />
                 <div class="local-actions">
                     <button class="quiet" on:click=quit>
-                        {move || t(if current.with(|local| local.as_ref().is_some_and(|local| local.game.winner.is_some())) {
-                            "local.newGame"
+                        {move || if current.with(|local| local.as_ref().is_some_and(|local| local.game.winner.is_some())) {
+                            view! { <crate::Icon name="rotate" />{t("local.newGame")} }
                         } else {
-                            "local.abandon"
-                        })}
+                            view! { <crate::Icon name="xmark" />{t("local.abandon")} }
+                        }}
                     </button>
                 </div>
             </Show>
@@ -225,7 +225,7 @@ fn Setup(current: RwSignal<Option<LocalGame>>) -> impl IntoView {
                     </Show>
                 }).collect_view()}
             </div>
-            <button class="primary" type="submit">{move || t("local.start")}</button>
+            <button class="primary" type="submit"><crate::Icon name="play" />{move || t("local.start")}</button>
         </form>
     }
 }

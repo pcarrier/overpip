@@ -57,7 +57,7 @@ trap cleanup EXIT
 # Snapshot the build inputs without copying Git, local state, or credentials.
 COPYFILE_DISABLE=1 tar -cf "$temp/source.tar" flake.nix flake.lock Cargo.toml Cargo.lock nix/image.nix bin/stage-web \
     app/Cargo.toml app/src core/Cargo.toml core/src gateway/Cargo.toml gateway/src \
-    web/Cargo.toml web/Trunk.toml web/index.html web/style.css web/assets web/locales web/src
+    web/Cargo.toml web/Trunk.toml web/index.html web/style.css web/assets web/locales web/pwa web/src
 archive=
 if [[ $(uname -s):$(uname -m) == Linux:x86_64 ]]; then
     progress "Building the Overpip image locally"

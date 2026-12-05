@@ -1,5 +1,6 @@
 {
   "nav": {
+    "install": "安装",
     "code": "源代码 (0BSD)",
     "main": "主导航",
     "local": "本地",
@@ -18,7 +19,7 @@
     "setUp": "开始本地游戏",
     "onlineTitle": "在线游戏",
     "onlineText": "在各自的设备上游戏。把链接分享给好友，或加入开放的牌桌。",
-    "openLobby": "打开在线大厅"
+    "openLobby": "打开大厅"
   },
   "game": {
     "back": "返回在线大厅",

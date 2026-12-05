@@ -1,5 +1,6 @@
 {
   "nav": {
+    "install": "Installer",
     "code": "Code (0BSD)",
     "main": "Navigation principale",
     "local": "Local",
@@ -18,7 +19,7 @@
     "setUp": "Préparer une partie locale",
     "onlineTitle": "Jouer en ligne",
     "onlineText": "Jouez sur des appareils séparés. Partagez un lien avec vos ami·e·s ou rejoignez une table ouverte.",
-    "openLobby": "Ouvrir le salon en ligne"
+    "openLobby": "Ouvrir le salon"
   },
   "game": {
     "back": "Retour au salon en ligne",
