@@ -281,6 +281,9 @@ fn Setup(current: RwSignal<Option<LocalGame>>, settings: RwSignal<BotSettings>) 
         let local = LocalGame::new((0..count).map(|seat| seat_name(names, seat)).collect());
         save(Some(&local));
         current.set(Some(local));
+        if let Some(window) = web_sys::window() {
+            window.scroll_to_with_x_and_y(0.0, 0.0);
+        }
     };
 
     view! {

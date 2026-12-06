@@ -129,29 +129,31 @@ fn App() -> impl IntoView {
                     <button class="text-button" on:click=move |_| session.error.set(None)>{move || t("nav.dismiss")}</button>
                 </p>
             })}
-            {move || match session.page.get() {
-                Page::Game(id) => view! { <GamePage id=id /> }.into_any(),
-                Page::Local => view! { <LocalPage /> }.into_any(),
-                Page::Online => view! { <Lobby /> }.into_any(),
-                Page::Rules => view! { <Rules /> }.into_any(),
-                Page::Home => view! { <Home /> }.into_any(),
-            }}
-            <footer class="site-footer">
-                <a id="install" href="#install">
-                    <Icon name="download" />
-                    {move || t("nav.install")}
-                </a>
-                <Show when=move || session.page.get() != Page::Rules>
-                    <PageLink page=Page::Rules>
-                        <Icon name="book-open" />
-                        {move || t("nav.howToPlay")}
-                    </PageLink>
-                </Show>
-                <a href="https://github.com/pcarrier/overpip">
-                    <Icon name="github" />
-                    {move || t("nav.code")}
-                </a>
-            </footer>
+            <div class="page-content">
+                {move || match session.page.get() {
+                    Page::Game(id) => view! { <GamePage id=id /> }.into_any(),
+                    Page::Local => view! { <LocalPage /> }.into_any(),
+                    Page::Online => view! { <Lobby /> }.into_any(),
+                    Page::Rules => view! { <Rules /> }.into_any(),
+                    Page::Home => view! { <Home /> }.into_any(),
+                }}
+                <footer class="site-footer">
+                    <a id="install" href="#install">
+                        <Icon name="download" />
+                        {move || t("nav.install")}
+                    </a>
+                    <Show when=move || session.page.get() != Page::Rules>
+                        <PageLink page=Page::Rules>
+                            <Icon name="book-open" />
+                            {move || t("nav.howToPlay")}
+                        </PageLink>
+                    </Show>
+                    <a href="https://github.com/pcarrier/overpip">
+                        <Icon name="github" />
+                        {move || t("nav.code")}
+                    </a>
+                </footer>
+            </div>
         </main>
     }
 }

@@ -18,6 +18,12 @@
 * { box-sizing: border-box; }
 body { margin: 0; }
 main { width: min(100% - 2rem, 70rem); margin-inline: auto; padding-block: 1.5rem 3rem; }
+/* Give the game the viewport space left below the header. Its controls and footer
+   stay in normal flow and can scroll beyond that space. */
+main:has(.table) { display: flex; flex-direction: column; height: 100svh; padding-bottom: 0; }
+.page-content { display: contents; }
+.page-content:has(.table) { display: block; flex: 1; container-type: size; }
+.page-content:has(.table) .site-footer { padding-bottom: 3rem; }
 header, header nav, .brand { display: flex; align-items: center; }
 header { justify-content: space-between; gap: 1rem; padding-bottom: 1.2rem; border-bottom: 1px solid var(--line); }
 header nav { gap: clamp(.75rem, 3vw, 1.5rem); }
@@ -144,7 +150,8 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .account input { background: var(--bg); color: inherit; border: 1px solid var(--control-line); padding: .5rem; max-width: 100%; }
 .error { padding: .6rem .85rem; border-radius: .5rem; background: #3b1e24; color: #ffd4d7; }
 .text-button { text-decoration: underline; background: transparent; color: inherit; }
-.match { padding-top: 1.2rem; }
+.match { --match-padding: 1.2rem; --back-height: 0px; padding-top: var(--match-padding); }
+.match:has(> .back) { --back-height: calc(1lh + .85rem); }
 .back { display: inline-block; margin-bottom: .85rem; }
 .waiting h1 { font-size: clamp(2.6rem, 8vw, 4rem); }
 .waiting p { margin-block: .7rem; }
@@ -183,6 +190,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .local-actions { margin-top: 1rem; }
 .table { display: grid; grid-template-columns: minmax(0, 38rem) minmax(14rem, 1fr); gap: clamp(1rem, 4vw, 2.4rem); align-items: start; }
 .board { margin-inline: auto; display: grid; grid-template-columns: repeat(var(--size), minmax(0, 1fr)); gap: clamp(.23rem, .7vw, .45rem); padding: clamp(.4rem, 1.3vw, .85rem); border: 1px solid var(--line); border-radius: .9rem; background: #0e1012; }
+.board { max-width: calc((100cqh - var(--match-padding) - var(--back-height) - .5rem) * var(--size) / var(--span)); }
 .cell { position: relative; aspect-ratio: 1; padding: 0; min-width: 0; border: 0; background: #2b3034; transition: background-color .15s; }
 .cell:not([aria-disabled="true"]):hover { background: #444e55; }
 .cell .face { position: absolute; inset: 0; animation: settle .19s ease-out; }
@@ -192,6 +200,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 @keyframes settle { from { opacity: .55; transform: scale(.91); } }
 @keyframes highlight { 48% { transform: scale(1.07); filter: brightness(1.2); } }
 .controls { border-top: 1px solid var(--line); padding-top: .9rem; }
+.turn { overflow-wrap: anywhere; }
 .controls p { margin-top: .55rem; }
 .hand { display: flex; gap: .48rem; margin-top: .95rem; }
 .hand .face { width: 4.2rem; }
@@ -220,7 +229,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
   .play-modes { grid-template-columns: 1fr; }
 }
 @media (max-width: 690px) {
-  .lobby-grid, .table { grid-template-columns: 1fr; }
+  .lobby-grid, .table { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 560px) {
   main { width: calc(100% - 1.4rem); padding-top: 1rem; }
@@ -233,6 +242,12 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 @media (max-width: 480px) {
   .rules-grid { grid-template-columns: 1fr; }
   .segments button span { display: none; }
+}
+@media (orientation: landscape) and (max-height: 32rem) and (min-width: 32rem) {
+  main:has(.table) { padding-top: .5rem; }
+  main:has(.table) header { padding-bottom: .5rem; }
+  .match { --match-padding: .5rem; }
+  .table { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

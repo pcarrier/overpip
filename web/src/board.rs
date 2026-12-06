@@ -150,9 +150,12 @@ pub fn Board(
     });
     let squares = move || area.get().cells().collect::<Vec<usize>>();
     let style = move || {
-        let columns = area.get().width();
+        let area = area.get();
+        let columns = area.width();
+        // The extra ring of legal moves can make the visible area taller than LIMIT.
+        let span = LIMIT.max(columns).max(area.height());
         format!(
-            "--size: {columns}; width: {}%",
+            "--size: {columns}; --span: {span}; width: {}%",
             (100 * columns / LIMIT).min(100)
         )
     };
