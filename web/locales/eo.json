@@ -13,6 +13,8 @@
   "home": {
     "title": "Vicigu vian koloron.",
     "pitch": "Kartludo por du ĝis kvar ludantoj. Faru vicon de kartoj en via koloro kaj gajnu du raŭndojn por venki en la ludo.",
+    "puntoCredit": "Overpip estas cifereca adaptaĵo de {punto}, kartludo de Bernhard Weber eldonita sub la marko Gamefactory.",
+    "puntoApp": "Oficiala aplikaĵo de Punto ĉe Google Play",
     "localTitle": "Ludi loke",
     "localText": "Ludu kontraŭ roboto aŭ dividu la ekranon kun amikoj. La ludo restas en ĉi tiu aparato.",
     "continue": "Daŭrigi lokan ludon",

@@ -13,6 +13,8 @@
   "home": {
     "title": "让你的颜色连成一线。",
     "pitch": "适合二至四人的纸牌游戏。用自己颜色的牌连成一线，先赢两局即赢得整场游戏。",
+    "puntoCredit": "Overpip 是纸牌游戏《{punto}》的数字改编版。原作由 Bernhard Weber 设计，以 Gamefactory 品牌发行。",
+    "puntoApp": "在 Google Play 查看 Punto 官方应用",
     "localTitle": "本地游戏",
     "localText": "与电脑对弈，或和朋友共用一个屏幕。游戏保存在本设备上。",
     "continue": "继续本地游戏",

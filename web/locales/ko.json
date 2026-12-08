@@ -13,6 +13,8 @@
   "home": {
     "title": "내 색을 한 줄로.",
     "pitch": "2~4명이 즐기는 카드 게임. 내 색 카드로 한 줄을 만들고 두 라운드를 먼저 이기면 게임에서 승리합니다.",
+    "puntoCredit": "Overpip은 Bernhard Weber가 만들고 Gamefactory 브랜드로 출시된 카드 게임 {punto}의 디지털 버전입니다.",
+    "puntoApp": "Google Play에서 공식 Punto 앱 보기",
     "localTitle": "로컬로 플레이",
     "localText": "봇과 대결하거나 친구와 화면을 공유해 플레이하세요. 게임은 이 기기에 저장됩니다.",
     "continue": "로컬 게임 계속하기",

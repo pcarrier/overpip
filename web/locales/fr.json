@@ -13,6 +13,8 @@
   "home": {
     "title": "Alignez votre couleur.",
     "pitch": "Un jeu de cartes pour deux à quatre joueur·euse·s. Formez une ligne de cartes de votre couleur et gagnez deux manches pour remporter la partie.",
+    "puntoCredit": "Overpip est une adaptation numérique de {punto}, un jeu de cartes de Bernhard Weber publié sous la marque Gamefactory.",
+    "puntoApp": "Application officielle de Punto sur Google Play",
     "localTitle": "Jouer en local",
     "localText": "Affrontez un robot ou partagez l’écran avec vos proches. La partie reste sur cet appareil.",
     "continue": "Reprendre la partie locale",

@@ -71,13 +71,16 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) clamp(10rem, 24vw, 18rem);
-  grid-template-areas: "title art" "pitch art";
+  grid-template-areas: "title art" "copy art";
   align-items: center;
   gap: 1rem 2rem;
   padding: clamp(2rem, 6vw, 4.5rem) 0 clamp(2rem, 5vw, 3.2rem);
 }
 .intro h1 { grid-area: title; max-width: 12ch; text-wrap: balance; font-size: clamp(2.6rem, 8vw, 5.4rem); letter-spacing: -.06em; }
-.intro p { grid-area: pitch; max-width: 31rem; font-size: 1.12rem; }
+.intro-copy { grid-area: copy; }
+.intro-copy > p { max-width: 31rem; font-size: 1.12rem; }
+.punto-credit { max-width: 37rem; margin-top: 1rem; }
+.punto-credit p + p { margin-top: .25rem; }
 .intro-cards { grid-area: art; display: flex; justify-content: center; }
 .face { --pip: var(--accent); display: grid; grid-template: 1fr repeat(3, 2fr) 1fr / 1fr repeat(3, 2fr) 1fr; place-items: center; aspect-ratio: 1; overflow: hidden; border-radius: .45rem; background: #090b0d; border: 1px solid #43494e; }
 .face i { width: 62%; aspect-ratio: 1; background: var(--pip); filter: drop-shadow(0 0 .15em color-mix(in srgb, var(--pip) 55%, transparent)); }
@@ -235,7 +238,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
   main { width: calc(100% - 1.4rem); padding-top: 1rem; }
   header, header nav { flex-wrap: wrap; }
   header { gap: .6rem; }
-  .intro { grid-template-columns: minmax(0, 1fr) clamp(5rem, 22vw, 7rem); grid-template-areas: "title art" "pitch pitch"; column-gap: 1rem; }
+  .intro { grid-template-columns: minmax(0, 1fr) clamp(5rem, 22vw, 7rem); grid-template-areas: "title art" "copy copy"; column-gap: 1rem; }
   .intro-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: .15rem; transform: rotate(-6deg); }
   .intro-cards .face:nth-child(n) { width: 100%; transform: none; }
 }

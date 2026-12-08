@@ -174,7 +174,27 @@ fn Home() -> impl IntoView {
     view! {
         <section class="intro">
             <h1>{move || t("home.title")}</h1>
-            <p>{move || t("home.pitch")}</p>
+            <div class="intro-copy">
+                <p>{move || t("home.pitch")}</p>
+                <div class="punto-credit">
+                    <p>
+                        {move || {
+                            let credit = t("home.puntoCredit");
+                            let (before, after) = credit.split_once("{punto}").unwrap_or((&credit, ""));
+                            view! {
+                                {before.to_owned()}
+                                <a href="https://www.gamefactory-games.com/de/spiele/646214">"Punto"</a>
+                                {after.to_owned()}
+                            }
+                        }}
+                    </p>
+                    <p>
+                        <a href="https://play.google.com/store/apps/details?id=com.sappicmind.punto.lite&hl=de">
+                            {move || t("home.puntoApp")}
+                        </a>
+                    </p>
+                </div>
+            </div>
             <div class="intro-cards" aria-hidden="true">{cards.into_iter().collect_view()}</div>
         </section>
         <div class="play-modes">

@@ -13,6 +13,8 @@
   "home": {
     "title": "自分の色を一列に。",
     "pitch": "2〜4人で遊ぶカードゲーム。自分の色のカードを一列に並べ、2ラウンド先取でゲームに勝ちます。",
+    "puntoCredit": "Overpipは、Bernhard Weberが考案し、Gamefactoryブランドで発売されたカードゲーム「{punto}」のデジタル版です。",
+    "puntoApp": "Google PlayでPuntoの公式アプリを見る",
     "localTitle": "ローカルで遊ぶ",
     "localText": "コンピューターと対戦したり、友達と画面を共有して遊べます。ゲームはこの端末に保存されます。",
     "continue": "ローカルゲームを続ける",

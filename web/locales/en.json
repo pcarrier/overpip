@@ -13,6 +13,8 @@
   "home": {
     "title": "Line up your color.",
     "pitch": "A card game for two to four players. Build a line of cards in your color and win two rounds to take the game.",
+    "puntoCredit": "Overpip is a digital adaptation of {punto}, a card game by Bernhard Weber published under the Gamefactory brand.",
+    "puntoApp": "Official Punto app on Google Play",
     "localTitle": "Play locally",
     "localText": "Play against a bot or share the screen with friends. Your game stays on this device.",
     "continue": "Continue local game",

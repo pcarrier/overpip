@@ -13,6 +13,8 @@
   "home": {
     "title": "Bring deine Farbe in Reihe.",
     "pitch": "Ein Kartenspiel für zwei bis vier Personen. Lege eine Reihe von Karten deiner Farbe und gewinne zwei Runden, um die Partie zu holen.",
+    "puntoCredit": "Overpip ist eine digitale Umsetzung von {punto}, einem Kartenspiel von Bernhard Weber, das unter der Marke Gamefactory erschienen ist.",
+    "puntoApp": "Offizielle Punto-App bei Google Play",
     "localTitle": "Lokal spielen",
     "localText": "Spielt gegen einen Bot oder teilt euch einen Bildschirm. Die Partie bleibt auf diesem Gerät.",
     "continue": "Lokale Partie fortsetzen",
