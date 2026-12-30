@@ -2,6 +2,14 @@
 
 Overpip is an online card game for two to four players. Offer a game in the lobby, join an open game, or choose **Find a game** to join the oldest open game of the chosen size (or offer one if there is none). Open a finished game to replay it. A game page shows who is on it and offers voice chat to everyone there. To share one screen, choose **Play locally**. In a game for two, three, or four players, use any seat’s robot button in setup or beside the board to hand it to the computer. Choose a difficulty for each seat, enable every seat to watch a game, or adjust the delay and auto-restart. The browser runs both the rules and the bots. Guests can choose a nickname, play immediately, and create a passkey later while keeping the same player identity and games.
 
+## Nicknames and passkeys
+
+Guests can share an unreserved nickname. Creating a passkey reserves the nickname in Overpip, including other capitalizations. Overpip trims surrounding whitespace and compares lowercase names. Guests already using a newly reserved name appear under a generated name while it is reserved. Signing out keeps the reservation. Saving a new nickname moves the reservation immediately and releases the previous name.
+
+Existing passkey accounts keep their names on upgrade. If several already use the same name, the lowest account ID keeps it. The others receive available `Player …` names and can rename themselves. The first account mutation saves these assignments together. Account IDs, passkeys and games stay intact.
+
+An operator can revoke a lost passkey with `bin/admin drop-passkey 'Mira'` on a local Flower instance or `bin/admin --cluster drop-passkey 'Mira'` on K3s. This removes every passkey and session for the current owner, assigns the old account a generated name and releases the nickname. Anyone claiming it gets no access to the former owner's games. The command needs Flower administrator access and is unavailable through the public gateway.
+
 ## Rules
 
 - There are 72 cards: four colors, two copies of each value from 1 to 9. Cards show their value as pips. The colors are Ember, Gold, Azure, and Violet, and each color has its own pip shape (circle, square, diamond, ring). With three players, Violet is neutral. With two players, each plays two full colors. With three, each plays one color plus six cards of the fourth, neutral color, which never counts for lines. With four, each plays one color.

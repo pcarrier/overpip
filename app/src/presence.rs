@@ -10,7 +10,7 @@ use flower_sdk::{
 };
 use overpip_core::api::Present;
 
-use crate::accounts::Accounts;
+use crate::accounts::account_if_present;
 use crate::auth::caller;
 use crate::matches::Matches;
 
@@ -100,7 +100,7 @@ pub fn presence(ctx: &mut QueryCtx<'_, '_>, id: String) -> Result<Vec<Present>> 
     ctx.changes_at(lapses)?;
     rows.into_iter()
         .map(|row| {
-            let name = Accounts::get(ctx, &row.account)?
+            let name = account_if_present(ctx, &row.account)?
                 .map(|account| account.name)
                 .unwrap_or_default();
             Ok(Present {

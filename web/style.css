@@ -145,11 +145,12 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .demo .face { transition: background-color .2s, color .2s; }
 .demo:hover .face, .winning-example .face { border-color: #fff8; }
 .account, .error { margin-top: 1rem; }
+.account h2 { overflow-wrap: anywhere; }
 .account p { margin-block: .6rem; }
 .account-actions { margin-top: .75rem; }
 .account-actions button + button { margin-left: .5rem; }
 .account form { margin-top: .65rem; display: flex; flex-wrap: wrap; gap: .55rem; align-items: end; }
-.account label { display: grid; gap: .25rem; }
+.account label { display: grid; gap: .25rem; min-width: 0; grid-template-columns: minmax(0, 1fr); }
 .account input { background: var(--bg); color: inherit; border: 1px solid var(--control-line); padding: .5rem; max-width: 100%; }
 .error { padding: .6rem .85rem; border-radius: .5rem; background: #3b1e24; color: #ffd4d7; }
 .text-button { text-decoration: underline; background: transparent; color: inherit; }

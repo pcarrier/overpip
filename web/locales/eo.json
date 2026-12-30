@@ -58,7 +58,8 @@
   "account": {
     "nickname": "Kromnomo",
     "save": "Konservi kromnomon",
-    "passkeyText": "Gardu viajn ludojn kaj ensalutu per alia aparato per ŝlosilo.",
+    "passkeyText": "Kreu ŝlosilon por rezervi vian kromnomon kaj daŭrigi viajn ludojn per aliaj aparatoj.",
+    "reservedText": "Via kromnomo estas rezervita en Overpip. Se vi ŝanĝos ĝin, la antaŭa nomo denove estos libera.",
     "createPasskey": "Krei ŝlosilon",
     "signIn": "Ensaluti",
     "signOut": "Elsaluti"
@@ -152,6 +153,7 @@
     "CEREMONY_EXPIRED": "La peto pri ŝlosilo eksvalidiĝis. Rekomencu.",
     "ALREADY_REGISTERED": "Ĉi tiu konto jam havas ŝlosilon.",
     "INVALID_NAME": "Elektu kromnomon de 1 ĝis {max} signoj.",
+    "NAME_TAKEN": "Tiu kromnomo estas rezervita sendepende de majuskloj kaj minuskloj. Elektu alian.",
     "INVALID_CAPACITY": "Elektu du, tri aŭ kvar ludantojn.",
     "NOT_FOUND": "Ludo ne trovita.",
     "STARTED": "Ĉi tiu ludo jam komenciĝis.",

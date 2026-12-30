@@ -10,7 +10,7 @@ use crate::passkey::{self, Ceremony};
 use crate::session::Session;
 
 #[component]
-pub fn AccountPanel(open: RwSignal<bool>, draft: RwSignal<String>) -> impl IntoView {
+pub fn AccountPanel(open: RwSignal<bool>) -> impl IntoView {
     let session = Session::get();
     let name = move || {
         session.account.with(|account| {
@@ -25,6 +25,21 @@ pub fn AccountPanel(open: RwSignal<bool>, draft: RwSignal<String>) -> impl IntoV
             .account
             .with(|account| account.as_ref().is_some_and(|account| account.registered))
     };
+    // A guest may lose their nickname to a passkey while this panel is open.
+    // Follow the new name unless this player is editing their own draft.
+    let draft = RwSignal::new(name());
+    Effect::new(move |previous: Option<Option<Account>>| {
+        let current = session.account.get();
+        let prior = previous.flatten();
+        if let Some(account) = &current
+            && prior.is_none_or(|old| {
+                old.id != account.id || draft.with_untracked(|text| *text == old.name)
+            })
+        {
+            draft.set(account.name.clone());
+        }
+        current
+    });
     let trimmed = move || draft.with(|draft| draft.trim().to_owned());
 
     let save = move |event: leptos::ev::SubmitEvent| {
@@ -65,7 +80,7 @@ pub fn AccountPanel(open: RwSignal<bool>, draft: RwSignal<String>) -> impl IntoV
     let sign_out = move |_| {
         session.act(async move {
             api::mutate::<()>("sign_out", json!({})).await?;
-            session.become_guest().await?;
+            session.forget();
             open.set(false);
             Ok(())
         })
@@ -91,7 +106,10 @@ pub fn AccountPanel(open: RwSignal<bool>, draft: RwSignal<String>) -> impl IntoV
             <div class="account-actions">
                 <Show
                     when=move || !registered()
-                    fallback=move || view! { <button class="quiet" disabled=move || session.busy.get() on:click=sign_out>{move || t("account.signOut")}</button> }
+                    fallback=move || view! {
+                        <p>{move || t("account.reservedText")}</p>
+                        <button class="quiet" disabled=move || session.busy.get() on:click=sign_out>{move || t("account.signOut")}</button>
+                    }
                 >
                     <p>{move || t("account.passkeyText")}</p>
                     <button class="quiet" disabled=move || session.busy.get() || trimmed().is_empty() on:click=register>

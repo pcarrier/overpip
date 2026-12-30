@@ -295,6 +295,7 @@ pub fn watch<T: DeserializeOwned + 'static>(
 ) -> Watch {
     let controller = AbortController::new().expect("AbortController is available");
     let signal = controller.signal();
+    let token = stored_token();
     spawn_local(async move {
         let connected = std::cell::Cell::new(false);
         let set_connected = |now: bool| {
@@ -308,7 +309,8 @@ pub fn watch<T: DeserializeOwned + 'static>(
                 on_value(value);
             };
             let stop = stream(method, &args, &signal, &on_snapshot).await;
-            if signal.aborted() {
+            // A sign-out for the old token must not clear its replacement.
+            if signal.aborted() || token != stored_token() {
                 return;
             }
             set_connected(false);

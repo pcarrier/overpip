@@ -58,7 +58,8 @@
   "account": {
     "nickname": "Spitzname",
     "save": "Spitznamen speichern",
-    "passkeyText": "Behalte deine Partien und melde dich mit einem Passkey auf einem anderen Gerät an.",
+    "passkeyText": "Erstelle einen Passkey, um deinen Spitznamen zu reservieren und auf anderen Geräten weiterzuspielen.",
+    "reservedText": "Dein Spitzname ist in Overpip reserviert. Wenn du ihn änderst, wird der alte Name wieder frei.",
     "createPasskey": "Passkey erstellen",
     "signIn": "Anmelden",
     "signOut": "Abmelden"
@@ -152,6 +153,7 @@
     "CEREMONY_EXPIRED": "Die Passkey-Anfrage ist abgelaufen. Bitte neu beginnen.",
     "ALREADY_REGISTERED": "Dieses Konto hat bereits einen Passkey.",
     "INVALID_NAME": "Wähle einen Spitznamen mit 1–{max} Zeichen.",
+    "NAME_TAKEN": "Dieser Spitzname ist unabhängig von Groß- und Kleinschreibung reserviert. Wähle einen anderen.",
     "INVALID_CAPACITY": "Wähle zwei, drei oder vier Personen.",
     "NOT_FOUND": "Partie nicht gefunden.",
     "STARTED": "Diese Partie hat bereits begonnen.",

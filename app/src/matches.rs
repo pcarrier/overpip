@@ -10,7 +10,7 @@ use flower_sdk::{
 use overpip_core::api::{Account, Listing, MatchView, PAGE_SIZE, Player, Status, Summary, Table};
 use overpip_core::rules::{Game, PLAYER_COUNTS, RecordedMove};
 
-use crate::accounts::{Accounts, account};
+use crate::accounts::{account, account_if_present};
 use crate::auth::{caller, viewer};
 use crate::random_hex;
 
@@ -269,7 +269,7 @@ fn current_players(ctx: &mut impl ReadCtx, players: &[Player]) -> Result<Vec<Pla
     players
         .iter()
         .map(|seat| {
-            let name = Accounts::get(ctx, &seat.id)?
+            let name = account_if_present(ctx, &seat.id)?
                 .map_or_else(|| seat.name.clone(), |account| account.name);
             Ok(Player {
                 id: seat.id.clone(),

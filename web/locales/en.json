@@ -58,7 +58,8 @@
   "account": {
     "nickname": "Nickname",
     "save": "Save nickname",
-    "passkeyText": "Keep your games and sign in on another device with a passkey.",
+    "passkeyText": "Create a passkey to reserve your nickname and keep your games across devices.",
+    "reservedText": "Your nickname is reserved in Overpip. Changing it frees the previous name for others.",
     "createPasskey": "Create passkey",
     "signIn": "Sign in",
     "signOut": "Sign out"
@@ -152,6 +153,7 @@
     "CEREMONY_EXPIRED": "Passkey request expired. Start again.",
     "ALREADY_REGISTERED": "This account already has a passkey.",
     "INVALID_NAME": "Choose a nickname of 1–{max} characters.",
+    "NAME_TAKEN": "That nickname is reserved, even with different capitalization. Choose another.",
     "INVALID_CAPACITY": "Choose two, three, or four players.",
     "NOT_FOUND": "Game not found.",
     "STARTED": "This game has already started.",

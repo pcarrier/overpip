@@ -58,7 +58,8 @@
   "account": {
     "nickname": "昵称",
     "save": "保存昵称",
-    "passkeyText": "创建通行密钥，即可保留游戏并在其他设备上登录。",
+    "passkeyText": "创建通行密钥，保留你的昵称，并在其他设备上继续游戏。",
+    "reservedText": "你已在 Overpip 保留此昵称。更改昵称后，其他人就可以使用原来的昵称。",
     "createPasskey": "创建通行密钥",
     "signIn": "登录",
     "signOut": "退出登录"
@@ -152,6 +153,7 @@
     "CEREMONY_EXPIRED": "通行密钥请求已过期，请重新开始。",
     "ALREADY_REGISTERED": "此账户已有通行密钥。",
     "INVALID_NAME": "请选择 1 至 {max} 个字符的昵称。",
+    "NAME_TAKEN": "该昵称已被保留，更改字母大小写也无法使用。请选择其他昵称。",
     "INVALID_CAPACITY": "请选择二人、三人或四人。",
     "NOT_FOUND": "找不到该游戏。",
     "STARTED": "这局游戏已经开始了。",

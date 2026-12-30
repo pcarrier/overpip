@@ -42,9 +42,10 @@ fn App() -> impl IntoView {
     provide_context(session);
 
     let online = Memo::new(move |_| session.page.with(Page::is_online));
-    // Local play can start without contacting the server.
+    // An old watch can report sign-out while a passkey action is still
+    // returning the replacement token. Wait until that action finishes.
     Effect::new(move |_| {
-        if online.get() && session.token.with(Option::is_none) {
+        if online.get() && session.token.with(Option::is_none) && !session.busy.get() {
             spawn_local(async move {
                 if let Err(failure) = session.become_guest().await {
                     session.report(failure);
@@ -84,15 +85,7 @@ fn App() -> impl IntoView {
     });
 
     let panel = RwSignal::new(false);
-    let draft = RwSignal::new(String::new());
-    let toggle_panel = move |_| {
-        if !panel.get_untracked() {
-            draft.set(session.account.with_untracked(|account| {
-                account.as_ref().map(|a| a.name.clone()).unwrap_or_default()
-            }));
-        }
-        panel.update(|open| *open = !*open);
-    };
+    let toggle_panel = move |_| panel.update(|open| *open = !*open);
     let account_label = move || {
         session.account.with(|account| match account {
             Some(account) if account.registered => account.name.clone(),
@@ -121,7 +114,7 @@ fn App() -> impl IntoView {
                 </nav>
             </header>
             <Show when=move || online.get() && panel.get()>
-                <AccountPanel open=panel draft=draft />
+                <AccountPanel open=panel />
             </Show>
             {move || session.error.get().map(|message| view! {
                 <p class="error" role="alert">

@@ -58,7 +58,8 @@
   "account": {
     "nickname": "Apelido",
     "save": "Salvar apelido",
-    "passkeyText": "Mantenha suas partidas e entre em outro aparelho com uma chave de acesso.",
+    "passkeyText": "Crie uma chave de acesso para reservar seu apelido e manter suas partidas em outros dispositivos.",
+    "reservedText": "Seu apelido está reservado no Overpip. Se você o alterar, o anterior ficará disponível.",
     "createPasskey": "Criar chave de acesso",
     "signIn": "Entrar",
     "signOut": "Sair"
@@ -152,6 +153,7 @@
     "CEREMONY_EXPIRED": "O pedido de chave de acesso expirou. Comece de novo.",
     "ALREADY_REGISTERED": "Esta conta já tem uma chave de acesso.",
     "INVALID_NAME": "Escolha um apelido de 1 a {max} caracteres.",
+    "NAME_TAKEN": "Esse apelido está reservado, mesmo se você mudar as letras maiúsculas e minúsculas. Escolha outro.",
     "INVALID_CAPACITY": "Escolha dois, três ou quatro jogadores.",
     "NOT_FOUND": "Partida não encontrada.",
     "STARTED": "Esta partida já começou.",

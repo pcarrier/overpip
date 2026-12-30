@@ -58,7 +58,8 @@
   "account": {
     "nickname": "Pseudo",
     "save": "Enregistrer le pseudo",
-    "passkeyText": "Gardez vos parties et connectez-vous sur un autre appareil avec une clé d’accès.",
+    "passkeyText": "Créez une clé d’accès pour réserver votre pseudo et retrouver vos parties sur vos autres appareils.",
+    "reservedText": "Votre pseudo est réservé dans Overpip. Si vous le changez, l’ancien redevient disponible.",
     "createPasskey": "Créer une clé d’accès",
     "signIn": "Se connecter",
     "signOut": "Se déconnecter"
@@ -152,6 +153,7 @@
     "CEREMONY_EXPIRED": "La demande de clé d’accès a expiré. Recommencez.",
     "ALREADY_REGISTERED": "Ce compte a déjà une clé d’accès.",
     "INVALID_NAME": "Choisissez un pseudo de 1 à {max} caractères.",
+    "NAME_TAKEN": "Ce pseudo est réservé, même si vous changez les majuscules et les minuscules. Choisissez-en un autre.",
     "INVALID_CAPACITY": "Choisissez deux, trois ou quatre joueur·euse·s.",
     "NOT_FOUND": "Partie introuvable.",
     "STARTED": "Cette partie a déjà commencé.",

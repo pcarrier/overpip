@@ -99,7 +99,10 @@ impl Session {
     /// Start over as a new guest.
     pub async fn become_guest(self) -> Result<(), ApiError> {
         let signed_in: SignedIn = api::mutate_public("guest", json!({})).await?;
-        self.sign_in(signed_in);
+        // Another tab may have signed in while the request was in flight.
+        if api::stored_token().is_none() {
+            self.sign_in(signed_in);
+        }
         Ok(())
     }
 
